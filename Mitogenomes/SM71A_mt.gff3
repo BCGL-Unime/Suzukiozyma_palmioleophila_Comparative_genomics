@@ -1,0 +1,94 @@
+##gff-version 3
+SM71A_mt	MFannot	gene	60	132	.	+	.	ID=SM71A_mt:trnQ(ttg);Name=trnQ(ttg)
+SM71A_mt	MFannot	tRNA	60	132	.	+	.	ID=SM71A_mt:trnQ(ttg):tRNA;Parent=SM71A_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+SM71A_mt	MFannot	gene	243	314	.	+	.	ID=SM71A_mt:trnD(gtc);Name=trnD(gtc)
+SM71A_mt	MFannot	tRNA	243	314	.	+	.	ID=SM71A_mt:trnD(gtc):tRNA;Parent=SM71A_mt:trnD(gtc);product=Aspartate;anticodon=(pos:275..277%2Caa:d)
+SM71A_mt	MFannot	gene	319	403	.	+	.	ID=SM71A_mt:trnS(gct);Name=trnS(gct)
+SM71A_mt	MFannot	tRNA	319	403	.	+	.	ID=SM71A_mt:trnS(gct):tRNA;Parent=SM71A_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:354..356%2Caa:s)
+SM71A_mt	MFannot	gene	463	534	.	+	.	ID=SM71A_mt:trnR(acg);Name=trnR(acg)
+SM71A_mt	MFannot	tRNA	463	534	.	+	.	ID=SM71A_mt:trnR(acg):tRNA;Parent=SM71A_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:496..498%2Caa:r)
+SM71A_mt	MFannot	gene	605	1990	.	+	.	ID=SM71A_mt:nad2;Name=nad2
+SM71A_mt	MFannot	CDS	605	1990	.	+	0	ID=SM71A_mt:nad2:CDS;Parent=SM71A_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+SM71A_mt	MFannot	gene	1990	2376	.	+	.	ID=SM71A_mt:nad3;Name=nad3
+SM71A_mt	MFannot	CDS	1990	2376	.	+	0	ID=SM71A_mt:nad3:CDS;Parent=SM71A_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+SM71A_mt	MFannot	gene	2490	2572	.	+	.	ID=SM71A_mt:trnS(tga);Name=trnS(tga)
+SM71A_mt	MFannot	tRNA	2490	2572	.	+	.	ID=SM71A_mt:trnS(tga):tRNA;Parent=SM71A_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2524..2526%2Caa:s)
+SM71A_mt	MFannot	gene	2648	2727	.	+	.	ID=SM71A_mt:trnL(tag);Name=trnL(tag)
+SM71A_mt	MFannot	tRNA	2648	2727	.	+	.	ID=SM71A_mt:trnL(tag):tRNA;Parent=SM71A_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2682..2684%2Caa:l)
+SM71A_mt	MFannot	gene	2781	4172	.	+	.	ID=SM71A_mt:nad4;Name=nad4
+SM71A_mt	MFannot	CDS	2781	4172	.	+	0	ID=SM71A_mt:nad4:CDS;Parent=SM71A_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+SM71A_mt	MFannot	gene	4172	4243	.	+	.	ID=SM71A_mt:trnM(cat);Name=trnM(cat);note=copy 1
+SM71A_mt	MFannot	tRNA	4172	4243	.	+	.	ID=SM71A_mt:trnM(cat):tRNA;Parent=SM71A_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4204..4206%2Caa:m)
+SM71A_mt	MFannot	gene	4330	4400	.	+	.	ID=SM71A_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+SM71A_mt	MFannot	tRNA	4330	4400	.	+	.	ID=SM71A_mt:trnM(cat).2:tRNA;Parent=SM71A_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4362..4364%2Caa:m)
+SM71A_mt	MFannot	gene	4422	5775	.	+	.	ID=SM71A_mt:rns;Name=rns
+SM71A_mt	MFannot	rRNA	4422	5775	.	+	.	ID=SM71A_mt:rns:rRNA;Parent=SM71A_mt:rns;product=small subunit ribosomal RNA
+SM71A_mt	MFannot	gene	5806	5877	.	+	.	ID=SM71A_mt:trnI(gat);Name=trnI(gat)
+SM71A_mt	MFannot	tRNA	5806	5877	.	+	.	ID=SM71A_mt:trnI(gat):tRNA;Parent=SM71A_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5839..5841%2Caa:i)
+SM71A_mt	MFannot	gene	5961	7127	.	+	.	ID=SM71A_mt:cob;Name=cob
+SM71A_mt	MFannot	CDS	5961	7127	.	+	0	ID=SM71A_mt:cob:CDS;Parent=SM71A_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+SM71A_mt	MFannot	gene	7286	7357	.	+	.	ID=SM71A_mt:trnR(tct);Name=trnR(tct)
+SM71A_mt	MFannot	tRNA	7286	7357	.	+	.	ID=SM71A_mt:trnR(tct):tRNA;Parent=SM71A_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:7319..7321%2Caa:r)
+SM71A_mt	MFannot	gene	7393	7464	.	+	.	ID=SM71A_mt:trnV(tac);Name=trnV(tac)
+SM71A_mt	MFannot	tRNA	7393	7464	.	+	.	ID=SM71A_mt:trnV(tac):tRNA;Parent=SM71A_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:7426..7428%2Caa:v)
+SM71A_mt	MFannot	gene	7497	7567	.	+	.	ID=SM71A_mt:trnW(tca);Name=trnW(tca)
+SM71A_mt	MFannot	tRNA	7497	7567	.	+	.	ID=SM71A_mt:trnW(tca):tRNA;Parent=SM71A_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:7529..7531%2Caa:w)
+SM71A_mt	MFannot	gene	7569	7640	.	+	.	ID=SM71A_mt:trnF(gaa);Name=trnF(gaa)
+SM71A_mt	MFannot	tRNA	7569	7640	.	+	.	ID=SM71A_mt:trnF(gaa):tRNA;Parent=SM71A_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:7602..7604%2Caa:f)
+SM71A_mt	MFannot	gene	7650	7721	.	+	.	ID=SM71A_mt:trnK(ttt);Name=trnK(ttt)
+SM71A_mt	MFannot	tRNA	7650	7721	.	+	.	ID=SM71A_mt:trnK(ttt):tRNA;Parent=SM71A_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:7683..7685%2Caa:k)
+SM71A_mt	MFannot	gene	7799	8608	.	+	.	ID=SM71A_mt:cox3;Name=cox3
+SM71A_mt	MFannot	CDS	7799	8608	.	+	0	ID=SM71A_mt:cox3:CDS;Parent=SM71A_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+SM71A_mt	MFannot	gene	8640	11166	.	+	.	ID=SM71A_mt:rnl;Name=rnl
+SM71A_mt	MFannot	rRNA	8640	11166	.	+	.	ID=SM71A_mt:rnl:rRNA;Parent=SM71A_mt:rnl;product=large subunit ribosomal RNA
+SM71A_mt	MFannot	gene	11300	11370	.	+	.	ID=SM71A_mt:trnA(tgc);Name=trnA(tgc)
+SM71A_mt	MFannot	tRNA	11300	11370	.	+	.	ID=SM71A_mt:trnA(tgc):tRNA;Parent=SM71A_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:11332..11334%2Caa:a)
+SM71A_mt	MFannot	gene	11415	12155	.	+	.	ID=SM71A_mt:cox2;Name=cox2
+SM71A_mt	MFannot	CDS	11415	12155	.	+	0	ID=SM71A_mt:cox2:CDS;Parent=SM71A_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+SM71A_mt	MFannot	gene	12141	12212	.	+	.	ID=SM71A_mt:trnN(gtt);Name=trnN(gtt)
+SM71A_mt	MFannot	tRNA	12141	12212	.	+	.	ID=SM71A_mt:trnN(gtt):tRNA;Parent=SM71A_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:12173..12175%2Caa:n)
+SM71A_mt	MFannot	gene	12417	12857	.	+	.	ID=SM71A_mt:nad6;Name=nad6
+SM71A_mt	MFannot	CDS	12417	12857	.	+	0	ID=SM71A_mt:nad6:CDS;Parent=SM71A_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+SM71A_mt	MFannot	gene	12857	13807	.	+	.	ID=SM71A_mt:nad1;Name=nad1
+SM71A_mt	MFannot	CDS	12857	13807	.	+	0	ID=SM71A_mt:nad1:CDS;Parent=SM71A_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+SM71A_mt	MFannot	gene	13833	13912	.	+	.	ID=SM71A_mt:trnL(taa);Name=trnL(taa)
+SM71A_mt	MFannot	tRNA	13833	13912	.	+	.	ID=SM71A_mt:trnL(taa):tRNA;Parent=SM71A_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:13866..13868%2Caa:l)
+SM71A_mt	MFannot	gene	13915	13998	.	+	.	ID=SM71A_mt:trnY(gta);Name=trnY(gta)
+SM71A_mt	MFannot	tRNA	13915	13998	.	+	.	ID=SM71A_mt:trnY(gta):tRNA;Parent=SM71A_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:13950..13952%2Caa:y)
+SM71A_mt	MFannot	gene	14108	14179	.	+	.	ID=SM71A_mt:trnH(gtg);Name=trnH(gtg)
+SM71A_mt	MFannot	tRNA	14108	14179	.	+	.	ID=SM71A_mt:trnH(gtg):tRNA;Parent=SM71A_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:14141..14143%2Caa:h)
+SM71A_mt	MFannot	gene	14181	14253	.	+	.	ID=SM71A_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+SM71A_mt	MFannot	tRNA	14181	14253	.	+	.	ID=SM71A_mt:trnM(cat).3:tRNA;Parent=SM71A_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:14215..14217%2Caa:m)
+SM71A_mt	MFannot	gene	14382	14454	.	+	.	ID=SM71A_mt:trnT(tgt);Name=trnT(tgt)
+SM71A_mt	MFannot	tRNA	14382	14454	.	+	.	ID=SM71A_mt:trnT(tgt):tRNA;Parent=SM71A_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:14415..14417%2Caa:t)
+SM71A_mt	MFannot	gene	14475	14545	.	+	.	ID=SM71A_mt:trnE(ttc);Name=trnE(ttc)
+SM71A_mt	MFannot	tRNA	14475	14545	.	+	.	ID=SM71A_mt:trnE(ttc):tRNA;Parent=SM71A_mt:trnE(ttc);product=Glutamate;anticodon=(pos:14507..14509%2Caa:e)
+SM71A_mt	MFannot	gene	14590	14661	.	+	.	ID=SM71A_mt:trnG(tcc);Name=trnG(tcc)
+SM71A_mt	MFannot	tRNA	14590	14661	.	+	.	ID=SM71A_mt:trnG(tcc):tRNA;Parent=SM71A_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:14623..14625%2Caa:g)
+SM71A_mt	MFannot	gene	14665	14737	.	+	.	ID=SM71A_mt:trnC(gca);Name=trnC(gca)
+SM71A_mt	MFannot	tRNA	14665	14737	.	+	.	ID=SM71A_mt:trnC(gca):tRNA;Parent=SM71A_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:14699..14701%2Caa:c)
+SM71A_mt	MFannot	gene	14829	14901	.	+	.	ID=SM71A_mt:trnP(tgg);Name=trnP(tgg)
+SM71A_mt	MFannot	tRNA	14829	14901	.	+	.	ID=SM71A_mt:trnP(tgg):tRNA;Parent=SM71A_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:14862..14864%2Caa:p)
+SM71A_mt	MFannot	gene	14994	15140	.	+	.	ID=SM71A_mt:atp8;Name=atp8
+SM71A_mt	MFannot	CDS	14994	15140	.	+	0	ID=SM71A_mt:atp8:CDS;Parent=SM71A_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+SM71A_mt	MFannot	gene	15400	16143	.	+	.	ID=SM71A_mt:atp6;Name=atp6
+SM71A_mt	MFannot	CDS	15400	16143	.	+	0	ID=SM71A_mt:atp6:CDS;Parent=SM71A_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+SM71A_mt	MFannot	gene	16357	16587	.	+	.	ID=SM71A_mt:atp9;Name=atp9
+SM71A_mt	MFannot	CDS	16357	16587	.	+	0	ID=SM71A_mt:atp9:CDS;Parent=SM71A_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+SM71A_mt	MFannot	gene	16914	17159	.	+	.	ID=SM71A_mt:nad4L;Name=nad4L
+SM71A_mt	MFannot	CDS	16914	17159	.	+	0	ID=SM71A_mt:nad4L:CDS;Parent=SM71A_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+SM71A_mt	MFannot	gene	17159	18817	.	+	.	ID=SM71A_mt:nad5;Name=nad5
+SM71A_mt	MFannot	CDS	17159	18817	.	+	0	ID=SM71A_mt:nad5:CDS;Parent=SM71A_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+SM71A_mt	MFannot	gene	19788	20825	.	+	.	ID=SM71A_mt:orf345;Name=orf345
+SM71A_mt	MFannot	CDS	19788	20825	.	+	0	ID=SM71A_mt:orf345:CDS;Parent=SM71A_mt:orf345;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19788..19790%2C aa : K)
+SM71A_mt	MFannot	gene	21640	22803	.	+	.	ID=SM71A_mt:orf387;Name=orf387
+SM71A_mt	MFannot	CDS	21640	22803	.	+	0	ID=SM71A_mt:orf387:CDS;Parent=SM71A_mt:orf387;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:21640..21642%2C aa : Q)
+SM71A_mt	MFannot	gene	19071	23887	.	+	.	ID=SM71A_mt:cox1;Name=cox1
+SM71A_mt	MFannot	CDS	19071	19785	.	+	0	ID=SM71A_mt:cox1:CDS;Parent=SM71A_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+SM71A_mt	MFannot	CDS	21629	21639	.	+	2	ID=SM71A_mt:cox1:CDS;Parent=SM71A_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+SM71A_mt	MFannot	CDS	22994	23887	.	+	0	ID=SM71A_mt:cox1:CDS;Parent=SM71A_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+SM71A_mt	MFannot	exon	19071	19785	.	+	.	Parent=SM71A_mt:cox1;number=1
+SM71A_mt	MFannot	exon	21629	21639	.	+	.	Parent=SM71A_mt:cox1;number=2
+SM71A_mt	MFannot	exon	22994	23887	.	+	.	Parent=SM71A_mt:cox1;number=3
+SM71A_mt	MFannot	intron	19786	21628	.	+	.	Parent=SM71A_mt:cox1;number=1;note=Group ID
+SM71A_mt	MFannot	intron	21640	22993	.	+	.	Parent=SM71A_mt:cox1;number=2;note=Group IB

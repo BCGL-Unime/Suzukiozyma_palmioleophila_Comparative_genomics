@@ -1,0 +1,106 @@
+##gff-version 3
+NRRLY17323_mt	MFannot	gene	60	132	.	+	.	ID=NRRLY17323_mt:trnQ(ttg);Name=trnQ(ttg)
+NRRLY17323_mt	MFannot	tRNA	60	132	.	+	.	ID=NRRLY17323_mt:trnQ(ttg):tRNA;Parent=NRRLY17323_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+NRRLY17323_mt	MFannot	gene	244	315	.	+	.	ID=NRRLY17323_mt:trnD(gtc);Name=trnD(gtc)
+NRRLY17323_mt	MFannot	tRNA	244	315	.	+	.	ID=NRRLY17323_mt:trnD(gtc):tRNA;Parent=NRRLY17323_mt:trnD(gtc);product=Aspartate;anticodon=(pos:276..278%2Caa:d)
+NRRLY17323_mt	MFannot	gene	320	404	.	+	.	ID=NRRLY17323_mt:trnS(gct);Name=trnS(gct)
+NRRLY17323_mt	MFannot	tRNA	320	404	.	+	.	ID=NRRLY17323_mt:trnS(gct):tRNA;Parent=NRRLY17323_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:355..357%2Caa:s)
+NRRLY17323_mt	MFannot	gene	464	535	.	+	.	ID=NRRLY17323_mt:trnR(acg);Name=trnR(acg)
+NRRLY17323_mt	MFannot	tRNA	464	535	.	+	.	ID=NRRLY17323_mt:trnR(acg):tRNA;Parent=NRRLY17323_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:497..499%2Caa:r)
+NRRLY17323_mt	MFannot	gene	606	1991	.	+	.	ID=NRRLY17323_mt:nad2;Name=nad2
+NRRLY17323_mt	MFannot	CDS	606	1991	.	+	0	ID=NRRLY17323_mt:nad2:CDS;Parent=NRRLY17323_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	gene	1991	2377	.	+	.	ID=NRRLY17323_mt:nad3;Name=nad3
+NRRLY17323_mt	MFannot	CDS	1991	2377	.	+	0	ID=NRRLY17323_mt:nad3:CDS;Parent=NRRLY17323_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	gene	2491	2573	.	+	.	ID=NRRLY17323_mt:trnS(tga);Name=trnS(tga)
+NRRLY17323_mt	MFannot	tRNA	2491	2573	.	+	.	ID=NRRLY17323_mt:trnS(tga):tRNA;Parent=NRRLY17323_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2525..2527%2Caa:s)
+NRRLY17323_mt	MFannot	gene	2623	2702	.	+	.	ID=NRRLY17323_mt:trnL(tag);Name=trnL(tag)
+NRRLY17323_mt	MFannot	tRNA	2623	2702	.	+	.	ID=NRRLY17323_mt:trnL(tag):tRNA;Parent=NRRLY17323_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2657..2659%2Caa:l)
+NRRLY17323_mt	MFannot	gene	2756	4144	.	+	.	ID=NRRLY17323_mt:nad4;Name=nad4
+NRRLY17323_mt	MFannot	CDS	2756	4144	.	+	0	ID=NRRLY17323_mt:nad4:CDS;Parent=NRRLY17323_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	gene	4148	4219	.	+	.	ID=NRRLY17323_mt:trnM(cat);Name=trnM(cat);note=copy 1
+NRRLY17323_mt	MFannot	tRNA	4148	4219	.	+	.	ID=NRRLY17323_mt:trnM(cat):tRNA;Parent=NRRLY17323_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4180..4182%2Caa:m)
+NRRLY17323_mt	MFannot	gene	4293	4363	.	+	.	ID=NRRLY17323_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+NRRLY17323_mt	MFannot	tRNA	4293	4363	.	+	.	ID=NRRLY17323_mt:trnM(cat).2:tRNA;Parent=NRRLY17323_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4325..4327%2Caa:m)
+NRRLY17323_mt	MFannot	gene	4385	5738	.	+	.	ID=NRRLY17323_mt:rns;Name=rns
+NRRLY17323_mt	MFannot	rRNA	4385	5738	.	+	.	ID=NRRLY17323_mt:rns:rRNA;Parent=NRRLY17323_mt:rns;product=small subunit ribosomal RNA
+NRRLY17323_mt	MFannot	gene	5767	5838	.	+	.	ID=NRRLY17323_mt:trnI(gat);Name=trnI(gat)
+NRRLY17323_mt	MFannot	tRNA	5767	5838	.	+	.	ID=NRRLY17323_mt:trnI(gat):tRNA;Parent=NRRLY17323_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5800..5802%2Caa:i)
+NRRLY17323_mt	MFannot	gene	6413	7354	.	+	.	ID=NRRLY17323_mt:orf313;Name=orf313
+NRRLY17323_mt	MFannot	CDS	6413	7354	.	+	0	ID=NRRLY17323_mt:orf313:CDS;Parent=NRRLY17323_mt:orf313;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:6413..6415%2C aa : I)
+NRRLY17323_mt	MFannot	gene	5921	8405	.	+	.	ID=NRRLY17323_mt:cob;Name=cob
+NRRLY17323_mt	MFannot	CDS	5921	6410	.	+	0	ID=NRRLY17323_mt:cob:CDS;Parent=NRRLY17323_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+NRRLY17323_mt	MFannot	CDS	7729	8405	.	+	2	ID=NRRLY17323_mt:cob:CDS;Parent=NRRLY17323_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+NRRLY17323_mt	MFannot	exon	5921	6410	.	+	.	Parent=NRRLY17323_mt:cob;number=1
+NRRLY17323_mt	MFannot	exon	7729	8405	.	+	.	Parent=NRRLY17323_mt:cob;number=2
+NRRLY17323_mt	MFannot	intron	6411	7728	.	+	.	Parent=NRRLY17323_mt:cob;number=1;note=Group IA
+NRRLY17323_mt	MFannot	gene	8565	8636	.	+	.	ID=NRRLY17323_mt:trnR(tct);Name=trnR(tct)
+NRRLY17323_mt	MFannot	tRNA	8565	8636	.	+	.	ID=NRRLY17323_mt:trnR(tct):tRNA;Parent=NRRLY17323_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:8598..8600%2Caa:r)
+NRRLY17323_mt	MFannot	gene	8672	8743	.	+	.	ID=NRRLY17323_mt:trnV(tac);Name=trnV(tac)
+NRRLY17323_mt	MFannot	tRNA	8672	8743	.	+	.	ID=NRRLY17323_mt:trnV(tac):tRNA;Parent=NRRLY17323_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:8705..8707%2Caa:v)
+NRRLY17323_mt	MFannot	gene	8776	8846	.	+	.	ID=NRRLY17323_mt:trnW(tca);Name=trnW(tca)
+NRRLY17323_mt	MFannot	tRNA	8776	8846	.	+	.	ID=NRRLY17323_mt:trnW(tca):tRNA;Parent=NRRLY17323_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:8808..8810%2Caa:w)
+NRRLY17323_mt	MFannot	gene	8848	8919	.	+	.	ID=NRRLY17323_mt:trnF(gaa);Name=trnF(gaa)
+NRRLY17323_mt	MFannot	tRNA	8848	8919	.	+	.	ID=NRRLY17323_mt:trnF(gaa):tRNA;Parent=NRRLY17323_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:8881..8883%2Caa:f)
+NRRLY17323_mt	MFannot	gene	8929	9000	.	+	.	ID=NRRLY17323_mt:trnK(ttt);Name=trnK(ttt)
+NRRLY17323_mt	MFannot	tRNA	8929	9000	.	+	.	ID=NRRLY17323_mt:trnK(ttt):tRNA;Parent=NRRLY17323_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:8962..8964%2Caa:k)
+NRRLY17323_mt	MFannot	gene	9078	9887	.	+	.	ID=NRRLY17323_mt:cox3;Name=cox3
+NRRLY17323_mt	MFannot	CDS	9078	9887	.	+	0	ID=NRRLY17323_mt:cox3:CDS;Parent=NRRLY17323_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+NRRLY17323_mt	MFannot	gene	9919	12443	.	+	.	ID=NRRLY17323_mt:rnl;Name=rnl
+NRRLY17323_mt	MFannot	rRNA	9919	12443	.	+	.	ID=NRRLY17323_mt:rnl:rRNA;Parent=NRRLY17323_mt:rnl;product=large subunit ribosomal RNA
+NRRLY17323_mt	MFannot	gene	12572	12642	.	+	.	ID=NRRLY17323_mt:trnA(tgc);Name=trnA(tgc)
+NRRLY17323_mt	MFannot	tRNA	12572	12642	.	+	.	ID=NRRLY17323_mt:trnA(tgc):tRNA;Parent=NRRLY17323_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:12604..12606%2Caa:a)
+NRRLY17323_mt	MFannot	gene	12687	13427	.	+	.	ID=NRRLY17323_mt:cox2;Name=cox2
+NRRLY17323_mt	MFannot	CDS	12687	13427	.	+	0	ID=NRRLY17323_mt:cox2:CDS;Parent=NRRLY17323_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+NRRLY17323_mt	MFannot	gene	13413	13484	.	+	.	ID=NRRLY17323_mt:trnN(gtt);Name=trnN(gtt)
+NRRLY17323_mt	MFannot	tRNA	13413	13484	.	+	.	ID=NRRLY17323_mt:trnN(gtt):tRNA;Parent=NRRLY17323_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:13445..13447%2Caa:n)
+NRRLY17323_mt	MFannot	gene	13681	14121	.	+	.	ID=NRRLY17323_mt:nad6;Name=nad6
+NRRLY17323_mt	MFannot	CDS	13681	14121	.	+	0	ID=NRRLY17323_mt:nad6:CDS;Parent=NRRLY17323_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	gene	14121	15071	.	+	.	ID=NRRLY17323_mt:nad1;Name=nad1
+NRRLY17323_mt	MFannot	CDS	14121	15071	.	+	0	ID=NRRLY17323_mt:nad1:CDS;Parent=NRRLY17323_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	gene	15097	15176	.	+	.	ID=NRRLY17323_mt:trnL(taa);Name=trnL(taa)
+NRRLY17323_mt	MFannot	tRNA	15097	15176	.	+	.	ID=NRRLY17323_mt:trnL(taa):tRNA;Parent=NRRLY17323_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:15130..15132%2Caa:l)
+NRRLY17323_mt	MFannot	gene	15179	15262	.	+	.	ID=NRRLY17323_mt:trnY(gta);Name=trnY(gta)
+NRRLY17323_mt	MFannot	tRNA	15179	15262	.	+	.	ID=NRRLY17323_mt:trnY(gta):tRNA;Parent=NRRLY17323_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:15214..15216%2Caa:y)
+NRRLY17323_mt	MFannot	gene	15372	15443	.	+	.	ID=NRRLY17323_mt:trnH(gtg);Name=trnH(gtg)
+NRRLY17323_mt	MFannot	tRNA	15372	15443	.	+	.	ID=NRRLY17323_mt:trnH(gtg):tRNA;Parent=NRRLY17323_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:15405..15407%2Caa:h)
+NRRLY17323_mt	MFannot	gene	15445	15517	.	+	.	ID=NRRLY17323_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+NRRLY17323_mt	MFannot	tRNA	15445	15517	.	+	.	ID=NRRLY17323_mt:trnM(cat).3:tRNA;Parent=NRRLY17323_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:15479..15481%2Caa:m)
+NRRLY17323_mt	MFannot	gene	15645	15717	.	+	.	ID=NRRLY17323_mt:trnT(tgt);Name=trnT(tgt)
+NRRLY17323_mt	MFannot	tRNA	15645	15717	.	+	.	ID=NRRLY17323_mt:trnT(tgt):tRNA;Parent=NRRLY17323_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:15678..15680%2Caa:t)
+NRRLY17323_mt	MFannot	gene	15736	15806	.	+	.	ID=NRRLY17323_mt:trnE(ttc);Name=trnE(ttc)
+NRRLY17323_mt	MFannot	tRNA	15736	15806	.	+	.	ID=NRRLY17323_mt:trnE(ttc):tRNA;Parent=NRRLY17323_mt:trnE(ttc);product=Glutamate;anticodon=(pos:15768..15770%2Caa:e)
+NRRLY17323_mt	MFannot	gene	15851	15922	.	+	.	ID=NRRLY17323_mt:trnG(tcc);Name=trnG(tcc)
+NRRLY17323_mt	MFannot	tRNA	15851	15922	.	+	.	ID=NRRLY17323_mt:trnG(tcc):tRNA;Parent=NRRLY17323_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:15884..15886%2Caa:g)
+NRRLY17323_mt	MFannot	gene	15926	15998	.	+	.	ID=NRRLY17323_mt:trnC(gca);Name=trnC(gca)
+NRRLY17323_mt	MFannot	tRNA	15926	15998	.	+	.	ID=NRRLY17323_mt:trnC(gca):tRNA;Parent=NRRLY17323_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:15960..15962%2Caa:c)
+NRRLY17323_mt	MFannot	gene	16090	16162	.	+	.	ID=NRRLY17323_mt:trnP(tgg);Name=trnP(tgg)
+NRRLY17323_mt	MFannot	tRNA	16090	16162	.	+	.	ID=NRRLY17323_mt:trnP(tgg):tRNA;Parent=NRRLY17323_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:16123..16125%2Caa:p)
+NRRLY17323_mt	MFannot	gene	16255	16401	.	+	.	ID=NRRLY17323_mt:atp8;Name=atp8
+NRRLY17323_mt	MFannot	CDS	16255	16401	.	+	0	ID=NRRLY17323_mt:atp8:CDS;Parent=NRRLY17323_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+NRRLY17323_mt	MFannot	gene	16661	17404	.	+	.	ID=NRRLY17323_mt:atp6;Name=atp6
+NRRLY17323_mt	MFannot	CDS	16661	17404	.	+	0	ID=NRRLY17323_mt:atp6:CDS;Parent=NRRLY17323_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+NRRLY17323_mt	MFannot	gene	17660	17890	.	+	.	ID=NRRLY17323_mt:atp9;Name=atp9
+NRRLY17323_mt	MFannot	CDS	17660	17890	.	+	0	ID=NRRLY17323_mt:atp9:CDS;Parent=NRRLY17323_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+NRRLY17323_mt	MFannot	gene	18217	18462	.	+	.	ID=NRRLY17323_mt:nad4L;Name=nad4L
+NRRLY17323_mt	MFannot	CDS	18217	18462	.	+	0	ID=NRRLY17323_mt:nad4L:CDS;Parent=NRRLY17323_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	gene	19044	20063	.	+	.	ID=NRRLY17323_mt:orf339;Name=orf339
+NRRLY17323_mt	MFannot	CDS	19044	20063	.	+	0	ID=NRRLY17323_mt:orf339:CDS;Parent=NRRLY17323_mt:orf339;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19044..19046%2C aa : W)
+NRRLY17323_mt	MFannot	gene	18462	21359	.	+	.	ID=NRRLY17323_mt:nad5;Name=nad5
+NRRLY17323_mt	MFannot	CDS	18462	19043	.	+	0	ID=NRRLY17323_mt:nad5:CDS;Parent=NRRLY17323_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	CDS	20283	21359	.	+	0	ID=NRRLY17323_mt:nad5:CDS;Parent=NRRLY17323_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+NRRLY17323_mt	MFannot	exon	18462	19043	.	+	.	Parent=NRRLY17323_mt:nad5;number=1
+NRRLY17323_mt	MFannot	exon	20283	21359	.	+	.	Parent=NRRLY17323_mt:nad5;number=2
+NRRLY17323_mt	MFannot	intron	19044	20282	.	+	.	Parent=NRRLY17323_mt:nad5;number=1;note=Group IB
+NRRLY17323_mt	MFannot	gene	22339	23523	.	+	.	ID=NRRLY17323_mt:orf394;Name=orf394
+NRRLY17323_mt	MFannot	CDS	22339	23523	.	+	0	ID=NRRLY17323_mt:orf394:CDS;Parent=NRRLY17323_mt:orf394;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:22339..22341%2C aa : Q)
+NRRLY17323_mt	MFannot	gene	23862	24911	.	+	.	ID=NRRLY17323_mt:orf349;Name=orf349
+NRRLY17323_mt	MFannot	CDS	23862	24911	.	+	0	ID=NRRLY17323_mt:orf349:CDS;Parent=NRRLY17323_mt:orf349;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:23862..23864%2C aa : Q)
+NRRLY17323_mt	MFannot	gene	21613	25859	.	+	.	ID=NRRLY17323_mt:cox1;Name=cox1
+NRRLY17323_mt	MFannot	CDS	21613	22338	.	+	0	ID=NRRLY17323_mt:cox1:CDS;Parent=NRRLY17323_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+NRRLY17323_mt	MFannot	CDS	23715	23861	.	+	0	ID=NRRLY17323_mt:cox1:CDS;Parent=NRRLY17323_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+NRRLY17323_mt	MFannot	CDS	25113	25859	.	+	0	ID=NRRLY17323_mt:cox1:CDS;Parent=NRRLY17323_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+NRRLY17323_mt	MFannot	exon	21613	22338	.	+	.	Parent=NRRLY17323_mt:cox1;number=1
+NRRLY17323_mt	MFannot	exon	23715	23861	.	+	.	Parent=NRRLY17323_mt:cox1;number=2
+NRRLY17323_mt	MFannot	exon	25113	25859	.	+	.	Parent=NRRLY17323_mt:cox1;number=3
+NRRLY17323_mt	MFannot	intron	22339	23714	.	+	.	Parent=NRRLY17323_mt:cox1;number=1;note=Group IB
+NRRLY17323_mt	MFannot	intron	23862	25112	.	+	.	Parent=NRRLY17323_mt:cox1;number=2;note=Group IB

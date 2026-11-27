@@ -1,0 +1,89 @@
+##gff-version 3
+LOC8_mt	MFannot	gene	60	132	.	+	.	ID=LOC8_mt:trnQ(ttg);Name=trnQ(ttg)
+LOC8_mt	MFannot	tRNA	60	132	.	+	.	ID=LOC8_mt:trnQ(ttg):tRNA;Parent=LOC8_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+LOC8_mt	MFannot	gene	243	314	.	+	.	ID=LOC8_mt:trnD(gtc);Name=trnD(gtc)
+LOC8_mt	MFannot	tRNA	243	314	.	+	.	ID=LOC8_mt:trnD(gtc):tRNA;Parent=LOC8_mt:trnD(gtc);product=Aspartate;anticodon=(pos:275..277%2Caa:d)
+LOC8_mt	MFannot	gene	319	403	.	+	.	ID=LOC8_mt:trnS(gct);Name=trnS(gct)
+LOC8_mt	MFannot	tRNA	319	403	.	+	.	ID=LOC8_mt:trnS(gct):tRNA;Parent=LOC8_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:354..356%2Caa:s)
+LOC8_mt	MFannot	gene	463	534	.	+	.	ID=LOC8_mt:trnR(acg);Name=trnR(acg)
+LOC8_mt	MFannot	tRNA	463	534	.	+	.	ID=LOC8_mt:trnR(acg):tRNA;Parent=LOC8_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:496..498%2Caa:r)
+LOC8_mt	MFannot	gene	605	1990	.	+	.	ID=LOC8_mt:nad2;Name=nad2
+LOC8_mt	MFannot	CDS	605	1990	.	+	0	ID=LOC8_mt:nad2:CDS;Parent=LOC8_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+LOC8_mt	MFannot	gene	1990	2376	.	+	.	ID=LOC8_mt:nad3;Name=nad3
+LOC8_mt	MFannot	CDS	1990	2376	.	+	0	ID=LOC8_mt:nad3:CDS;Parent=LOC8_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+LOC8_mt	MFannot	gene	2490	2572	.	+	.	ID=LOC8_mt:trnS(tga);Name=trnS(tga)
+LOC8_mt	MFannot	tRNA	2490	2572	.	+	.	ID=LOC8_mt:trnS(tga):tRNA;Parent=LOC8_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2524..2526%2Caa:s)
+LOC8_mt	MFannot	gene	2648	2727	.	+	.	ID=LOC8_mt:trnL(tag);Name=trnL(tag)
+LOC8_mt	MFannot	tRNA	2648	2727	.	+	.	ID=LOC8_mt:trnL(tag):tRNA;Parent=LOC8_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2682..2684%2Caa:l)
+LOC8_mt	MFannot	gene	2781	4169	.	+	.	ID=LOC8_mt:nad4;Name=nad4
+LOC8_mt	MFannot	CDS	2781	4169	.	+	0	ID=LOC8_mt:nad4:CDS;Parent=LOC8_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+LOC8_mt	MFannot	gene	4173	4244	.	+	.	ID=LOC8_mt:trnM(cat);Name=trnM(cat);note=copy 1
+LOC8_mt	MFannot	tRNA	4173	4244	.	+	.	ID=LOC8_mt:trnM(cat):tRNA;Parent=LOC8_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4205..4207%2Caa:m)
+LOC8_mt	MFannot	gene	4323	4393	.	+	.	ID=LOC8_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+LOC8_mt	MFannot	tRNA	4323	4393	.	+	.	ID=LOC8_mt:trnM(cat).2:tRNA;Parent=LOC8_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4355..4357%2Caa:m)
+LOC8_mt	MFannot	gene	4415	5768	.	+	.	ID=LOC8_mt:rns;Name=rns
+LOC8_mt	MFannot	rRNA	4415	5768	.	+	.	ID=LOC8_mt:rns:rRNA;Parent=LOC8_mt:rns;product=small subunit ribosomal RNA
+LOC8_mt	MFannot	gene	5798	5869	.	+	.	ID=LOC8_mt:trnI(gat);Name=trnI(gat)
+LOC8_mt	MFannot	tRNA	5798	5869	.	+	.	ID=LOC8_mt:trnI(gat):tRNA;Parent=LOC8_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5831..5833%2Caa:i)
+LOC8_mt	MFannot	gene	5952	7118	.	+	.	ID=LOC8_mt:cob;Name=cob
+LOC8_mt	MFannot	CDS	5952	7118	.	+	0	ID=LOC8_mt:cob:CDS;Parent=LOC8_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+LOC8_mt	MFannot	gene	7277	7348	.	+	.	ID=LOC8_mt:trnR(tct);Name=trnR(tct)
+LOC8_mt	MFannot	tRNA	7277	7348	.	+	.	ID=LOC8_mt:trnR(tct):tRNA;Parent=LOC8_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:7310..7312%2Caa:r)
+LOC8_mt	MFannot	gene	7384	7455	.	+	.	ID=LOC8_mt:trnV(tac);Name=trnV(tac)
+LOC8_mt	MFannot	tRNA	7384	7455	.	+	.	ID=LOC8_mt:trnV(tac):tRNA;Parent=LOC8_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:7417..7419%2Caa:v)
+LOC8_mt	MFannot	gene	7488	7558	.	+	.	ID=LOC8_mt:trnW(tca);Name=trnW(tca)
+LOC8_mt	MFannot	tRNA	7488	7558	.	+	.	ID=LOC8_mt:trnW(tca):tRNA;Parent=LOC8_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:7520..7522%2Caa:w)
+LOC8_mt	MFannot	gene	7560	7631	.	+	.	ID=LOC8_mt:trnF(gaa);Name=trnF(gaa)
+LOC8_mt	MFannot	tRNA	7560	7631	.	+	.	ID=LOC8_mt:trnF(gaa):tRNA;Parent=LOC8_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:7593..7595%2Caa:f)
+LOC8_mt	MFannot	gene	7641	7712	.	+	.	ID=LOC8_mt:trnK(ttt);Name=trnK(ttt)
+LOC8_mt	MFannot	tRNA	7641	7712	.	+	.	ID=LOC8_mt:trnK(ttt):tRNA;Parent=LOC8_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:7674..7676%2Caa:k)
+LOC8_mt	MFannot	gene	7791	8600	.	+	.	ID=LOC8_mt:cox3;Name=cox3
+LOC8_mt	MFannot	CDS	7791	8600	.	+	0	ID=LOC8_mt:cox3:CDS;Parent=LOC8_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+LOC8_mt	MFannot	gene	8632	11156	.	+	.	ID=LOC8_mt:rnl;Name=rnl
+LOC8_mt	MFannot	rRNA	8632	11156	.	+	.	ID=LOC8_mt:rnl:rRNA;Parent=LOC8_mt:rnl;product=large subunit ribosomal RNA
+LOC8_mt	MFannot	gene	11285	11355	.	+	.	ID=LOC8_mt:trnA(tgc);Name=trnA(tgc)
+LOC8_mt	MFannot	tRNA	11285	11355	.	+	.	ID=LOC8_mt:trnA(tgc):tRNA;Parent=LOC8_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:11317..11319%2Caa:a)
+LOC8_mt	MFannot	gene	11400	12140	.	+	.	ID=LOC8_mt:cox2;Name=cox2
+LOC8_mt	MFannot	CDS	11400	12140	.	+	0	ID=LOC8_mt:cox2:CDS;Parent=LOC8_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+LOC8_mt	MFannot	gene	12126	12197	.	+	.	ID=LOC8_mt:trnN(gtt);Name=trnN(gtt)
+LOC8_mt	MFannot	tRNA	12126	12197	.	+	.	ID=LOC8_mt:trnN(gtt):tRNA;Parent=LOC8_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:12158..12160%2Caa:n)
+LOC8_mt	MFannot	gene	12396	12836	.	+	.	ID=LOC8_mt:nad6;Name=nad6
+LOC8_mt	MFannot	CDS	12396	12836	.	+	0	ID=LOC8_mt:nad6:CDS;Parent=LOC8_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+LOC8_mt	MFannot	gene	12836	13786	.	+	.	ID=LOC8_mt:nad1;Name=nad1
+LOC8_mt	MFannot	CDS	12836	13786	.	+	0	ID=LOC8_mt:nad1:CDS;Parent=LOC8_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+LOC8_mt	MFannot	gene	13812	13891	.	+	.	ID=LOC8_mt:trnL(taa);Name=trnL(taa)
+LOC8_mt	MFannot	tRNA	13812	13891	.	+	.	ID=LOC8_mt:trnL(taa):tRNA;Parent=LOC8_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:13845..13847%2Caa:l)
+LOC8_mt	MFannot	gene	13894	13977	.	+	.	ID=LOC8_mt:trnY(gta);Name=trnY(gta)
+LOC8_mt	MFannot	tRNA	13894	13977	.	+	.	ID=LOC8_mt:trnY(gta):tRNA;Parent=LOC8_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:13929..13931%2Caa:y)
+LOC8_mt	MFannot	gene	14068	14139	.	+	.	ID=LOC8_mt:trnH(gtg);Name=trnH(gtg)
+LOC8_mt	MFannot	tRNA	14068	14139	.	+	.	ID=LOC8_mt:trnH(gtg):tRNA;Parent=LOC8_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:14101..14103%2Caa:h)
+LOC8_mt	MFannot	gene	14141	14213	.	+	.	ID=LOC8_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+LOC8_mt	MFannot	tRNA	14141	14213	.	+	.	ID=LOC8_mt:trnM(cat).3:tRNA;Parent=LOC8_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:14175..14177%2Caa:m)
+LOC8_mt	MFannot	gene	14339	14411	.	+	.	ID=LOC8_mt:trnT(tgt);Name=trnT(tgt)
+LOC8_mt	MFannot	tRNA	14339	14411	.	+	.	ID=LOC8_mt:trnT(tgt):tRNA;Parent=LOC8_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:14372..14374%2Caa:t)
+LOC8_mt	MFannot	gene	14429	14499	.	+	.	ID=LOC8_mt:trnE(ttc);Name=trnE(ttc)
+LOC8_mt	MFannot	tRNA	14429	14499	.	+	.	ID=LOC8_mt:trnE(ttc):tRNA;Parent=LOC8_mt:trnE(ttc);product=Glutamate;anticodon=(pos:14461..14463%2Caa:e)
+LOC8_mt	MFannot	gene	14544	14615	.	+	.	ID=LOC8_mt:trnG(tcc);Name=trnG(tcc)
+LOC8_mt	MFannot	tRNA	14544	14615	.	+	.	ID=LOC8_mt:trnG(tcc):tRNA;Parent=LOC8_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:14577..14579%2Caa:g)
+LOC8_mt	MFannot	gene	14619	14691	.	+	.	ID=LOC8_mt:trnC(gca);Name=trnC(gca)
+LOC8_mt	MFannot	tRNA	14619	14691	.	+	.	ID=LOC8_mt:trnC(gca):tRNA;Parent=LOC8_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:14653..14655%2Caa:c)
+LOC8_mt	MFannot	gene	14783	14855	.	+	.	ID=LOC8_mt:trnP(tgg);Name=trnP(tgg)
+LOC8_mt	MFannot	tRNA	14783	14855	.	+	.	ID=LOC8_mt:trnP(tgg):tRNA;Parent=LOC8_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:14816..14818%2Caa:p)
+LOC8_mt	MFannot	gene	14948	15094	.	+	.	ID=LOC8_mt:atp8;Name=atp8
+LOC8_mt	MFannot	CDS	14948	15094	.	+	0	ID=LOC8_mt:atp8:CDS;Parent=LOC8_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+LOC8_mt	MFannot	gene	15354	16097	.	+	.	ID=LOC8_mt:atp6;Name=atp6
+LOC8_mt	MFannot	CDS	15354	16097	.	+	0	ID=LOC8_mt:atp6:CDS;Parent=LOC8_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+LOC8_mt	MFannot	gene	16352	16582	.	+	.	ID=LOC8_mt:atp9;Name=atp9
+LOC8_mt	MFannot	CDS	16352	16582	.	+	0	ID=LOC8_mt:atp9:CDS;Parent=LOC8_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+LOC8_mt	MFannot	gene	16909	17154	.	+	.	ID=LOC8_mt:nad4L;Name=nad4L
+LOC8_mt	MFannot	CDS	16909	17154	.	+	0	ID=LOC8_mt:nad4L:CDS;Parent=LOC8_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+LOC8_mt	MFannot	gene	17154	18812	.	+	.	ID=LOC8_mt:nad5;Name=nad5
+LOC8_mt	MFannot	CDS	17154	18812	.	+	0	ID=LOC8_mt:nad5:CDS;Parent=LOC8_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+LOC8_mt	MFannot	gene	19808	20992	.	+	.	ID=LOC8_mt:orf394;Name=orf394
+LOC8_mt	MFannot	CDS	19808	20992	.	+	0	ID=LOC8_mt:orf394:CDS;Parent=LOC8_mt:orf394;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19808..19810%2C aa : Q)
+LOC8_mt	MFannot	gene	19082	22076	.	+	.	ID=LOC8_mt:cox1;Name=cox1
+LOC8_mt	MFannot	CDS	19082	19807	.	+	0	ID=LOC8_mt:cox1:CDS;Parent=LOC8_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC8_mt	MFannot	CDS	21183	22076	.	+	0	ID=LOC8_mt:cox1:CDS;Parent=LOC8_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC8_mt	MFannot	exon	19082	19807	.	+	.	Parent=LOC8_mt:cox1;number=1
+LOC8_mt	MFannot	exon	21183	22076	.	+	.	Parent=LOC8_mt:cox1;number=2
+LOC8_mt	MFannot	intron	19808	21182	.	+	.	Parent=LOC8_mt:cox1;number=1;note=Group IB

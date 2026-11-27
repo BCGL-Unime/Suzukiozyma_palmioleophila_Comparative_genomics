@@ -1,0 +1,94 @@
+##gff-version 3
+LOC16_mt	MFannot	gene	60	132	.	+	.	ID=LOC16_mt:trnQ(ttg);Name=trnQ(ttg)
+LOC16_mt	MFannot	tRNA	60	132	.	+	.	ID=LOC16_mt:trnQ(ttg):tRNA;Parent=LOC16_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+LOC16_mt	MFannot	gene	233	304	.	+	.	ID=LOC16_mt:trnD(gtc);Name=trnD(gtc)
+LOC16_mt	MFannot	tRNA	233	304	.	+	.	ID=LOC16_mt:trnD(gtc):tRNA;Parent=LOC16_mt:trnD(gtc);product=Aspartate;anticodon=(pos:265..267%2Caa:d)
+LOC16_mt	MFannot	gene	309	393	.	+	.	ID=LOC16_mt:trnS(gct);Name=trnS(gct)
+LOC16_mt	MFannot	tRNA	309	393	.	+	.	ID=LOC16_mt:trnS(gct):tRNA;Parent=LOC16_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:344..346%2Caa:s)
+LOC16_mt	MFannot	gene	453	524	.	+	.	ID=LOC16_mt:trnR(acg);Name=trnR(acg)
+LOC16_mt	MFannot	tRNA	453	524	.	+	.	ID=LOC16_mt:trnR(acg):tRNA;Parent=LOC16_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:486..488%2Caa:r)
+LOC16_mt	MFannot	gene	595	1980	.	+	.	ID=LOC16_mt:nad2;Name=nad2
+LOC16_mt	MFannot	CDS	595	1980	.	+	0	ID=LOC16_mt:nad2:CDS;Parent=LOC16_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+LOC16_mt	MFannot	gene	1980	2366	.	+	.	ID=LOC16_mt:nad3;Name=nad3
+LOC16_mt	MFannot	CDS	1980	2366	.	+	0	ID=LOC16_mt:nad3:CDS;Parent=LOC16_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+LOC16_mt	MFannot	gene	2480	2562	.	+	.	ID=LOC16_mt:trnS(tga);Name=trnS(tga)
+LOC16_mt	MFannot	tRNA	2480	2562	.	+	.	ID=LOC16_mt:trnS(tga):tRNA;Parent=LOC16_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2514..2516%2Caa:s)
+LOC16_mt	MFannot	gene	2645	2724	.	+	.	ID=LOC16_mt:trnL(tag);Name=trnL(tag)
+LOC16_mt	MFannot	tRNA	2645	2724	.	+	.	ID=LOC16_mt:trnL(tag):tRNA;Parent=LOC16_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2679..2681%2Caa:l)
+LOC16_mt	MFannot	gene	2778	4166	.	+	.	ID=LOC16_mt:nad4;Name=nad4
+LOC16_mt	MFannot	CDS	2778	4166	.	+	0	ID=LOC16_mt:nad4:CDS;Parent=LOC16_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+LOC16_mt	MFannot	gene	4170	4241	.	+	.	ID=LOC16_mt:trnM(cat);Name=trnM(cat);note=copy 1
+LOC16_mt	MFannot	tRNA	4170	4241	.	+	.	ID=LOC16_mt:trnM(cat):tRNA;Parent=LOC16_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4202..4204%2Caa:m)
+LOC16_mt	MFannot	gene	4322	4392	.	+	.	ID=LOC16_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+LOC16_mt	MFannot	tRNA	4322	4392	.	+	.	ID=LOC16_mt:trnM(cat).2:tRNA;Parent=LOC16_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4354..4356%2Caa:m)
+LOC16_mt	MFannot	gene	4414	5767	.	+	.	ID=LOC16_mt:rns;Name=rns
+LOC16_mt	MFannot	rRNA	4414	5767	.	+	.	ID=LOC16_mt:rns:rRNA;Parent=LOC16_mt:rns;product=small subunit ribosomal RNA
+LOC16_mt	MFannot	gene	5798	5869	.	+	.	ID=LOC16_mt:trnI(gat);Name=trnI(gat)
+LOC16_mt	MFannot	tRNA	5798	5869	.	+	.	ID=LOC16_mt:trnI(gat):tRNA;Parent=LOC16_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5831..5833%2Caa:i)
+LOC16_mt	MFannot	gene	5954	7120	.	+	.	ID=LOC16_mt:cob;Name=cob
+LOC16_mt	MFannot	CDS	5954	7120	.	+	0	ID=LOC16_mt:cob:CDS;Parent=LOC16_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+LOC16_mt	MFannot	gene	7274	7345	.	+	.	ID=LOC16_mt:trnR(tct);Name=trnR(tct)
+LOC16_mt	MFannot	tRNA	7274	7345	.	+	.	ID=LOC16_mt:trnR(tct):tRNA;Parent=LOC16_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:7307..7309%2Caa:r)
+LOC16_mt	MFannot	gene	7381	7452	.	+	.	ID=LOC16_mt:trnV(tac);Name=trnV(tac)
+LOC16_mt	MFannot	tRNA	7381	7452	.	+	.	ID=LOC16_mt:trnV(tac):tRNA;Parent=LOC16_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:7414..7416%2Caa:v)
+LOC16_mt	MFannot	gene	7485	7555	.	+	.	ID=LOC16_mt:trnW(tca);Name=trnW(tca)
+LOC16_mt	MFannot	tRNA	7485	7555	.	+	.	ID=LOC16_mt:trnW(tca):tRNA;Parent=LOC16_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:7517..7519%2Caa:w)
+LOC16_mt	MFannot	gene	7557	7628	.	+	.	ID=LOC16_mt:trnF(gaa);Name=trnF(gaa)
+LOC16_mt	MFannot	tRNA	7557	7628	.	+	.	ID=LOC16_mt:trnF(gaa):tRNA;Parent=LOC16_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:7590..7592%2Caa:f)
+LOC16_mt	MFannot	gene	7638	7709	.	+	.	ID=LOC16_mt:trnK(ttt);Name=trnK(ttt)
+LOC16_mt	MFannot	tRNA	7638	7709	.	+	.	ID=LOC16_mt:trnK(ttt):tRNA;Parent=LOC16_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:7671..7673%2Caa:k)
+LOC16_mt	MFannot	gene	7791	8600	.	+	.	ID=LOC16_mt:cox3;Name=cox3
+LOC16_mt	MFannot	CDS	7791	8600	.	+	0	ID=LOC16_mt:cox3:CDS;Parent=LOC16_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+LOC16_mt	MFannot	gene	8624	11150	.	+	.	ID=LOC16_mt:rnl;Name=rnl
+LOC16_mt	MFannot	rRNA	8624	11150	.	+	.	ID=LOC16_mt:rnl:rRNA;Parent=LOC16_mt:rnl;product=large subunit ribosomal RNA
+LOC16_mt	MFannot	gene	11279	11349	.	+	.	ID=LOC16_mt:trnA(tgc);Name=trnA(tgc)
+LOC16_mt	MFannot	tRNA	11279	11349	.	+	.	ID=LOC16_mt:trnA(tgc):tRNA;Parent=LOC16_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:11311..11313%2Caa:a)
+LOC16_mt	MFannot	gene	11394	12134	.	+	.	ID=LOC16_mt:cox2;Name=cox2
+LOC16_mt	MFannot	CDS	11394	12134	.	+	0	ID=LOC16_mt:cox2:CDS;Parent=LOC16_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+LOC16_mt	MFannot	gene	12120	12191	.	+	.	ID=LOC16_mt:trnN(gtt);Name=trnN(gtt)
+LOC16_mt	MFannot	tRNA	12120	12191	.	+	.	ID=LOC16_mt:trnN(gtt):tRNA;Parent=LOC16_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:12152..12154%2Caa:n)
+LOC16_mt	MFannot	gene	12393	12833	.	+	.	ID=LOC16_mt:nad6;Name=nad6
+LOC16_mt	MFannot	CDS	12393	12833	.	+	0	ID=LOC16_mt:nad6:CDS;Parent=LOC16_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+LOC16_mt	MFannot	gene	12833	13831	.	+	.	ID=LOC16_mt:nad1;Name=nad1
+LOC16_mt	MFannot	CDS	12833	13831	.	+	0	ID=LOC16_mt:nad1:CDS;Parent=LOC16_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+LOC16_mt	MFannot	gene	13811	13890	.	+	.	ID=LOC16_mt:trnL(taa);Name=trnL(taa)
+LOC16_mt	MFannot	tRNA	13811	13890	.	+	.	ID=LOC16_mt:trnL(taa):tRNA;Parent=LOC16_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:13844..13846%2Caa:l)
+LOC16_mt	MFannot	gene	13893	13976	.	+	.	ID=LOC16_mt:trnY(gta);Name=trnY(gta)
+LOC16_mt	MFannot	tRNA	13893	13976	.	+	.	ID=LOC16_mt:trnY(gta):tRNA;Parent=LOC16_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:13928..13930%2Caa:y)
+LOC16_mt	MFannot	gene	14086	14157	.	+	.	ID=LOC16_mt:trnH(gtg);Name=trnH(gtg)
+LOC16_mt	MFannot	tRNA	14086	14157	.	+	.	ID=LOC16_mt:trnH(gtg):tRNA;Parent=LOC16_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:14119..14121%2Caa:h)
+LOC16_mt	MFannot	gene	14159	14231	.	+	.	ID=LOC16_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+LOC16_mt	MFannot	tRNA	14159	14231	.	+	.	ID=LOC16_mt:trnM(cat).3:tRNA;Parent=LOC16_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:14193..14195%2Caa:m)
+LOC16_mt	MFannot	gene	14359	14431	.	+	.	ID=LOC16_mt:trnT(tgt);Name=trnT(tgt)
+LOC16_mt	MFannot	tRNA	14359	14431	.	+	.	ID=LOC16_mt:trnT(tgt):tRNA;Parent=LOC16_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:14392..14394%2Caa:t)
+LOC16_mt	MFannot	gene	14447	14517	.	+	.	ID=LOC16_mt:trnE(ttc);Name=trnE(ttc)
+LOC16_mt	MFannot	tRNA	14447	14517	.	+	.	ID=LOC16_mt:trnE(ttc):tRNA;Parent=LOC16_mt:trnE(ttc);product=Glutamate;anticodon=(pos:14479..14481%2Caa:e)
+LOC16_mt	MFannot	gene	14561	14632	.	+	.	ID=LOC16_mt:trnG(tcc);Name=trnG(tcc)
+LOC16_mt	MFannot	tRNA	14561	14632	.	+	.	ID=LOC16_mt:trnG(tcc):tRNA;Parent=LOC16_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:14594..14596%2Caa:g)
+LOC16_mt	MFannot	gene	14636	14708	.	+	.	ID=LOC16_mt:trnC(gca);Name=trnC(gca)
+LOC16_mt	MFannot	tRNA	14636	14708	.	+	.	ID=LOC16_mt:trnC(gca):tRNA;Parent=LOC16_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:14670..14672%2Caa:c)
+LOC16_mt	MFannot	gene	14800	14872	.	+	.	ID=LOC16_mt:trnP(tgg);Name=trnP(tgg)
+LOC16_mt	MFannot	tRNA	14800	14872	.	+	.	ID=LOC16_mt:trnP(tgg):tRNA;Parent=LOC16_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:14833..14835%2Caa:p)
+LOC16_mt	MFannot	gene	14965	15111	.	+	.	ID=LOC16_mt:atp8;Name=atp8
+LOC16_mt	MFannot	CDS	14965	15111	.	+	0	ID=LOC16_mt:atp8:CDS;Parent=LOC16_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+LOC16_mt	MFannot	gene	15360	16103	.	+	.	ID=LOC16_mt:atp6;Name=atp6
+LOC16_mt	MFannot	CDS	15360	16103	.	+	0	ID=LOC16_mt:atp6:CDS;Parent=LOC16_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+LOC16_mt	MFannot	gene	16323	16553	.	+	.	ID=LOC16_mt:atp9;Name=atp9
+LOC16_mt	MFannot	CDS	16323	16553	.	+	0	ID=LOC16_mt:atp9:CDS;Parent=LOC16_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+LOC16_mt	MFannot	gene	16880	17125	.	+	.	ID=LOC16_mt:nad4L;Name=nad4L
+LOC16_mt	MFannot	CDS	16880	17125	.	+	0	ID=LOC16_mt:nad4L:CDS;Parent=LOC16_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+LOC16_mt	MFannot	gene	17125	18783	.	+	.	ID=LOC16_mt:nad5;Name=nad5
+LOC16_mt	MFannot	CDS	17125	18783	.	+	0	ID=LOC16_mt:nad5:CDS;Parent=LOC16_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+LOC16_mt	MFannot	gene	19903	20952	.	+	.	ID=LOC16_mt:orf349;Name=orf349
+LOC16_mt	MFannot	CDS	19903	20952	.	+	0	ID=LOC16_mt:orf349:CDS;Parent=LOC16_mt:orf349;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19903..19905%2C aa : Q)
+LOC16_mt	MFannot	gene	19030	23364	.	+	.	ID=LOC16_mt:cox1;Name=cox1
+LOC16_mt	MFannot	CDS	19030	19902	.	+	0	ID=LOC16_mt:cox1:CDS;Parent=LOC16_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC16_mt	MFannot	CDS	21155	21258	.	+	0	ID=LOC16_mt:cox1:CDS;Parent=LOC16_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC16_mt	MFannot	CDS	22722	23364	.	+	1	ID=LOC16_mt:cox1:CDS;Parent=LOC16_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC16_mt	MFannot	exon	19030	19902	.	+	.	Parent=LOC16_mt:cox1;number=1
+LOC16_mt	MFannot	exon	21155	21258	.	+	.	Parent=LOC16_mt:cox1;number=2
+LOC16_mt	MFannot	exon	22722	23364	.	+	.	Parent=LOC16_mt:cox1;number=3
+LOC16_mt	MFannot	intron	19903	21154	.	+	.	Parent=LOC16_mt:cox1;number=1;note=Group IB
+LOC16_mt	MFannot	intron	21259	22721	.	+	.	Parent=LOC16_mt:cox1;number=2;note=Group I%3B boundaries corrected manually (see fix_cox1.py)
+LOC16_mt	MFannot	gene	21260	22246	.	+	.	ID=LOC16_mt:orf328;Name=orf328
+LOC16_mt	MFannot	CDS	21260	22246	.	+	0	ID=LOC16_mt:orf328:CDS;Parent=LOC16_mt:orf328;product=LAGLIDADG homing endonuclease;note=cox1 intron 2 ORF%2C in frame with upstream exon

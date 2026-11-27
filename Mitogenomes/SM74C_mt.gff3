@@ -1,0 +1,100 @@
+##gff-version 3
+SM74C_mt	MFannot	gene	60	132	.	+	.	ID=SM74C_mt:trnQ(ttg);Name=trnQ(ttg)
+SM74C_mt	MFannot	tRNA	60	132	.	+	.	ID=SM74C_mt:trnQ(ttg):tRNA;Parent=SM74C_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+SM74C_mt	MFannot	gene	243	314	.	+	.	ID=SM74C_mt:trnD(gtc);Name=trnD(gtc)
+SM74C_mt	MFannot	tRNA	243	314	.	+	.	ID=SM74C_mt:trnD(gtc):tRNA;Parent=SM74C_mt:trnD(gtc);product=Aspartate;anticodon=(pos:275..277%2Caa:d)
+SM74C_mt	MFannot	gene	319	403	.	+	.	ID=SM74C_mt:trnS(gct);Name=trnS(gct)
+SM74C_mt	MFannot	tRNA	319	403	.	+	.	ID=SM74C_mt:trnS(gct):tRNA;Parent=SM74C_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:354..356%2Caa:s)
+SM74C_mt	MFannot	gene	463	534	.	+	.	ID=SM74C_mt:trnR(acg);Name=trnR(acg)
+SM74C_mt	MFannot	tRNA	463	534	.	+	.	ID=SM74C_mt:trnR(acg):tRNA;Parent=SM74C_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:496..498%2Caa:r)
+SM74C_mt	MFannot	gene	605	1990	.	+	.	ID=SM74C_mt:nad2;Name=nad2
+SM74C_mt	MFannot	CDS	605	1990	.	+	0	ID=SM74C_mt:nad2:CDS;Parent=SM74C_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+SM74C_mt	MFannot	gene	1990	2376	.	+	.	ID=SM74C_mt:nad3;Name=nad3
+SM74C_mt	MFannot	CDS	1990	2376	.	+	0	ID=SM74C_mt:nad3:CDS;Parent=SM74C_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+SM74C_mt	MFannot	gene	2490	2572	.	+	.	ID=SM74C_mt:trnS(tga);Name=trnS(tga)
+SM74C_mt	MFannot	tRNA	2490	2572	.	+	.	ID=SM74C_mt:trnS(tga):tRNA;Parent=SM74C_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2524..2526%2Caa:s)
+SM74C_mt	MFannot	gene	2648	2727	.	+	.	ID=SM74C_mt:trnL(tag);Name=trnL(tag)
+SM74C_mt	MFannot	tRNA	2648	2727	.	+	.	ID=SM74C_mt:trnL(tag):tRNA;Parent=SM74C_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2682..2684%2Caa:l)
+SM74C_mt	MFannot	gene	2781	4172	.	+	.	ID=SM74C_mt:nad4;Name=nad4
+SM74C_mt	MFannot	CDS	2781	4172	.	+	0	ID=SM74C_mt:nad4:CDS;Parent=SM74C_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+SM74C_mt	MFannot	gene	4172	4243	.	+	.	ID=SM74C_mt:trnM(cat);Name=trnM(cat);note=copy 1
+SM74C_mt	MFannot	tRNA	4172	4243	.	+	.	ID=SM74C_mt:trnM(cat):tRNA;Parent=SM74C_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4204..4206%2Caa:m)
+SM74C_mt	MFannot	gene	4330	4400	.	+	.	ID=SM74C_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+SM74C_mt	MFannot	tRNA	4330	4400	.	+	.	ID=SM74C_mt:trnM(cat).2:tRNA;Parent=SM74C_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4362..4364%2Caa:m)
+SM74C_mt	MFannot	gene	4422	5775	.	+	.	ID=SM74C_mt:rns;Name=rns
+SM74C_mt	MFannot	rRNA	4422	5775	.	+	.	ID=SM74C_mt:rns:rRNA;Parent=SM74C_mt:rns;product=small subunit ribosomal RNA
+SM74C_mt	MFannot	gene	5806	5877	.	+	.	ID=SM74C_mt:trnI(gat);Name=trnI(gat)
+SM74C_mt	MFannot	tRNA	5806	5877	.	+	.	ID=SM74C_mt:trnI(gat):tRNA;Parent=SM74C_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5839..5841%2Caa:i)
+SM74C_mt	MFannot	gene	5961	7127	.	+	.	ID=SM74C_mt:cob;Name=cob
+SM74C_mt	MFannot	CDS	5961	7127	.	+	0	ID=SM74C_mt:cob:CDS;Parent=SM74C_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+SM74C_mt	MFannot	gene	7286	7357	.	+	.	ID=SM74C_mt:trnR(tct);Name=trnR(tct)
+SM74C_mt	MFannot	tRNA	7286	7357	.	+	.	ID=SM74C_mt:trnR(tct):tRNA;Parent=SM74C_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:7319..7321%2Caa:r)
+SM74C_mt	MFannot	gene	7393	7464	.	+	.	ID=SM74C_mt:trnV(tac);Name=trnV(tac)
+SM74C_mt	MFannot	tRNA	7393	7464	.	+	.	ID=SM74C_mt:trnV(tac):tRNA;Parent=SM74C_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:7426..7428%2Caa:v)
+SM74C_mt	MFannot	gene	7497	7567	.	+	.	ID=SM74C_mt:trnW(tca);Name=trnW(tca)
+SM74C_mt	MFannot	tRNA	7497	7567	.	+	.	ID=SM74C_mt:trnW(tca):tRNA;Parent=SM74C_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:7529..7531%2Caa:w)
+SM74C_mt	MFannot	gene	7569	7640	.	+	.	ID=SM74C_mt:trnF(gaa);Name=trnF(gaa)
+SM74C_mt	MFannot	tRNA	7569	7640	.	+	.	ID=SM74C_mt:trnF(gaa):tRNA;Parent=SM74C_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:7602..7604%2Caa:f)
+SM74C_mt	MFannot	gene	7650	7721	.	+	.	ID=SM74C_mt:trnK(ttt);Name=trnK(ttt)
+SM74C_mt	MFannot	tRNA	7650	7721	.	+	.	ID=SM74C_mt:trnK(ttt):tRNA;Parent=SM74C_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:7683..7685%2Caa:k)
+SM74C_mt	MFannot	gene	7799	8608	.	+	.	ID=SM74C_mt:cox3;Name=cox3
+SM74C_mt	MFannot	CDS	7799	8608	.	+	0	ID=SM74C_mt:cox3:CDS;Parent=SM74C_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+SM74C_mt	MFannot	gene	8640	11166	.	+	.	ID=SM74C_mt:rnl;Name=rnl
+SM74C_mt	MFannot	rRNA	8640	11166	.	+	.	ID=SM74C_mt:rnl:rRNA;Parent=SM74C_mt:rnl;product=large subunit ribosomal RNA
+SM74C_mt	MFannot	gene	11300	11370	.	+	.	ID=SM74C_mt:trnA(tgc);Name=trnA(tgc)
+SM74C_mt	MFannot	tRNA	11300	11370	.	+	.	ID=SM74C_mt:trnA(tgc):tRNA;Parent=SM74C_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:11332..11334%2Caa:a)
+SM74C_mt	MFannot	gene	11415	12155	.	+	.	ID=SM74C_mt:cox2;Name=cox2
+SM74C_mt	MFannot	CDS	11415	12155	.	+	0	ID=SM74C_mt:cox2:CDS;Parent=SM74C_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+SM74C_mt	MFannot	gene	12141	12212	.	+	.	ID=SM74C_mt:trnN(gtt);Name=trnN(gtt)
+SM74C_mt	MFannot	tRNA	12141	12212	.	+	.	ID=SM74C_mt:trnN(gtt):tRNA;Parent=SM74C_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:12173..12175%2Caa:n)
+SM74C_mt	MFannot	gene	12417	12857	.	+	.	ID=SM74C_mt:nad6;Name=nad6
+SM74C_mt	MFannot	CDS	12417	12857	.	+	0	ID=SM74C_mt:nad6:CDS;Parent=SM74C_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+SM74C_mt	MFannot	gene	12857	13807	.	+	.	ID=SM74C_mt:nad1;Name=nad1
+SM74C_mt	MFannot	CDS	12857	13807	.	+	0	ID=SM74C_mt:nad1:CDS;Parent=SM74C_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+SM74C_mt	MFannot	gene	13833	13912	.	+	.	ID=SM74C_mt:trnL(taa);Name=trnL(taa)
+SM74C_mt	MFannot	tRNA	13833	13912	.	+	.	ID=SM74C_mt:trnL(taa):tRNA;Parent=SM74C_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:13866..13868%2Caa:l)
+SM74C_mt	MFannot	gene	13915	13998	.	+	.	ID=SM74C_mt:trnY(gta);Name=trnY(gta)
+SM74C_mt	MFannot	tRNA	13915	13998	.	+	.	ID=SM74C_mt:trnY(gta):tRNA;Parent=SM74C_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:13950..13952%2Caa:y)
+SM74C_mt	MFannot	gene	14108	14179	.	+	.	ID=SM74C_mt:trnH(gtg);Name=trnH(gtg)
+SM74C_mt	MFannot	tRNA	14108	14179	.	+	.	ID=SM74C_mt:trnH(gtg):tRNA;Parent=SM74C_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:14141..14143%2Caa:h)
+SM74C_mt	MFannot	gene	14181	14253	.	+	.	ID=SM74C_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+SM74C_mt	MFannot	tRNA	14181	14253	.	+	.	ID=SM74C_mt:trnM(cat).3:tRNA;Parent=SM74C_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:14215..14217%2Caa:m)
+SM74C_mt	MFannot	gene	14382	14454	.	+	.	ID=SM74C_mt:trnT(tgt);Name=trnT(tgt)
+SM74C_mt	MFannot	tRNA	14382	14454	.	+	.	ID=SM74C_mt:trnT(tgt):tRNA;Parent=SM74C_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:14415..14417%2Caa:t)
+SM74C_mt	MFannot	gene	14475	14545	.	+	.	ID=SM74C_mt:trnE(ttc);Name=trnE(ttc)
+SM74C_mt	MFannot	tRNA	14475	14545	.	+	.	ID=SM74C_mt:trnE(ttc):tRNA;Parent=SM74C_mt:trnE(ttc);product=Glutamate;anticodon=(pos:14507..14509%2Caa:e)
+SM74C_mt	MFannot	gene	14590	14661	.	+	.	ID=SM74C_mt:trnG(tcc);Name=trnG(tcc)
+SM74C_mt	MFannot	tRNA	14590	14661	.	+	.	ID=SM74C_mt:trnG(tcc):tRNA;Parent=SM74C_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:14623..14625%2Caa:g)
+SM74C_mt	MFannot	gene	14665	14737	.	+	.	ID=SM74C_mt:trnC(gca);Name=trnC(gca)
+SM74C_mt	MFannot	tRNA	14665	14737	.	+	.	ID=SM74C_mt:trnC(gca):tRNA;Parent=SM74C_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:14699..14701%2Caa:c)
+SM74C_mt	MFannot	gene	14829	14901	.	+	.	ID=SM74C_mt:trnP(tgg);Name=trnP(tgg)
+SM74C_mt	MFannot	tRNA	14829	14901	.	+	.	ID=SM74C_mt:trnP(tgg):tRNA;Parent=SM74C_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:14862..14864%2Caa:p)
+SM74C_mt	MFannot	gene	14994	15140	.	+	.	ID=SM74C_mt:atp8;Name=atp8
+SM74C_mt	MFannot	CDS	14994	15140	.	+	0	ID=SM74C_mt:atp8:CDS;Parent=SM74C_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+SM74C_mt	MFannot	gene	15400	16143	.	+	.	ID=SM74C_mt:atp6;Name=atp6
+SM74C_mt	MFannot	CDS	15400	16143	.	+	0	ID=SM74C_mt:atp6:CDS;Parent=SM74C_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+SM74C_mt	MFannot	gene	16357	16587	.	+	.	ID=SM74C_mt:atp9;Name=atp9
+SM74C_mt	MFannot	CDS	16357	16587	.	+	0	ID=SM74C_mt:atp9:CDS;Parent=SM74C_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+SM74C_mt	MFannot	gene	16914	17159	.	+	.	ID=SM74C_mt:nad4L;Name=nad4L
+SM74C_mt	MFannot	CDS	16914	17159	.	+	0	ID=SM74C_mt:nad4L:CDS;Parent=SM74C_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+SM74C_mt	MFannot	gene	17741	18760	.	+	.	ID=SM74C_mt:orf339;Name=orf339
+SM74C_mt	MFannot	CDS	17741	18760	.	+	0	ID=SM74C_mt:orf339:CDS;Parent=SM74C_mt:orf339;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:17741..17743%2C aa : W)
+SM74C_mt	MFannot	gene	17159	20056	.	+	.	ID=SM74C_mt:nad5;Name=nad5
+SM74C_mt	MFannot	CDS	17159	17740	.	+	0	ID=SM74C_mt:nad5:CDS;Parent=SM74C_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+SM74C_mt	MFannot	CDS	18980	20056	.	+	0	ID=SM74C_mt:nad5:CDS;Parent=SM74C_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+SM74C_mt	MFannot	exon	17159	17740	.	+	.	Parent=SM74C_mt:nad5;number=1
+SM74C_mt	MFannot	exon	18980	20056	.	+	.	Parent=SM74C_mt:nad5;number=2
+SM74C_mt	MFannot	intron	17741	18979	.	+	.	Parent=SM74C_mt:nad5;number=1;note=Group IB
+SM74C_mt	MFannot	gene	21027	22064	.	+	.	ID=SM74C_mt:orf345;Name=orf345
+SM74C_mt	MFannot	CDS	21027	22064	.	+	0	ID=SM74C_mt:orf345:CDS;Parent=SM74C_mt:orf345;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:21027..21029%2C aa : K)
+SM74C_mt	MFannot	gene	22879	24042	.	+	.	ID=SM74C_mt:orf387;Name=orf387
+SM74C_mt	MFannot	CDS	22879	24042	.	+	0	ID=SM74C_mt:orf387:CDS;Parent=SM74C_mt:orf387;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:22879..22881%2C aa : Q)
+SM74C_mt	MFannot	gene	20310	25126	.	+	.	ID=SM74C_mt:cox1;Name=cox1
+SM74C_mt	MFannot	CDS	20310	21024	.	+	0	ID=SM74C_mt:cox1:CDS;Parent=SM74C_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+SM74C_mt	MFannot	CDS	22868	22878	.	+	2	ID=SM74C_mt:cox1:CDS;Parent=SM74C_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+SM74C_mt	MFannot	CDS	24233	25126	.	+	0	ID=SM74C_mt:cox1:CDS;Parent=SM74C_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+SM74C_mt	MFannot	exon	20310	21024	.	+	.	Parent=SM74C_mt:cox1;number=1
+SM74C_mt	MFannot	exon	22868	22878	.	+	.	Parent=SM74C_mt:cox1;number=2
+SM74C_mt	MFannot	exon	24233	25126	.	+	.	Parent=SM74C_mt:cox1;number=3
+SM74C_mt	MFannot	intron	21025	22867	.	+	.	Parent=SM74C_mt:cox1;number=1;note=Group ID
+SM74C_mt	MFannot	intron	22879	24232	.	+	.	Parent=SM74C_mt:cox1;number=2;note=Group IB

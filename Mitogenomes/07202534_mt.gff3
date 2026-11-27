@@ -1,0 +1,106 @@
+##gff-version 3
+07202534_mt	MFannot	gene	60	132	.	+	.	ID=07202534_mt:trnQ(ttg);Name=trnQ(ttg)
+07202534_mt	MFannot	tRNA	60	132	.	+	.	ID=07202534_mt:trnQ(ttg):tRNA;Parent=07202534_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+07202534_mt	MFannot	gene	244	315	.	+	.	ID=07202534_mt:trnD(gtc);Name=trnD(gtc)
+07202534_mt	MFannot	tRNA	244	315	.	+	.	ID=07202534_mt:trnD(gtc):tRNA;Parent=07202534_mt:trnD(gtc);product=Aspartate;anticodon=(pos:276..278%2Caa:d)
+07202534_mt	MFannot	gene	320	404	.	+	.	ID=07202534_mt:trnS(gct);Name=trnS(gct)
+07202534_mt	MFannot	tRNA	320	404	.	+	.	ID=07202534_mt:trnS(gct):tRNA;Parent=07202534_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:355..357%2Caa:s)
+07202534_mt	MFannot	gene	464	535	.	+	.	ID=07202534_mt:trnR(acg);Name=trnR(acg)
+07202534_mt	MFannot	tRNA	464	535	.	+	.	ID=07202534_mt:trnR(acg):tRNA;Parent=07202534_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:497..499%2Caa:r)
+07202534_mt	MFannot	gene	606	1991	.	+	.	ID=07202534_mt:nad2;Name=nad2
+07202534_mt	MFannot	CDS	606	1991	.	+	0	ID=07202534_mt:nad2:CDS;Parent=07202534_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+07202534_mt	MFannot	gene	1991	2377	.	+	.	ID=07202534_mt:nad3;Name=nad3
+07202534_mt	MFannot	CDS	1991	2377	.	+	0	ID=07202534_mt:nad3:CDS;Parent=07202534_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+07202534_mt	MFannot	gene	2491	2573	.	+	.	ID=07202534_mt:trnS(tga);Name=trnS(tga)
+07202534_mt	MFannot	tRNA	2491	2573	.	+	.	ID=07202534_mt:trnS(tga):tRNA;Parent=07202534_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2525..2527%2Caa:s)
+07202534_mt	MFannot	gene	2623	2702	.	+	.	ID=07202534_mt:trnL(tag);Name=trnL(tag)
+07202534_mt	MFannot	tRNA	2623	2702	.	+	.	ID=07202534_mt:trnL(tag):tRNA;Parent=07202534_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2657..2659%2Caa:l)
+07202534_mt	MFannot	gene	2756	4144	.	+	.	ID=07202534_mt:nad4;Name=nad4
+07202534_mt	MFannot	CDS	2756	4144	.	+	0	ID=07202534_mt:nad4:CDS;Parent=07202534_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+07202534_mt	MFannot	gene	4148	4219	.	+	.	ID=07202534_mt:trnM(cat);Name=trnM(cat);note=copy 1
+07202534_mt	MFannot	tRNA	4148	4219	.	+	.	ID=07202534_mt:trnM(cat):tRNA;Parent=07202534_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4180..4182%2Caa:m)
+07202534_mt	MFannot	gene	4293	4363	.	+	.	ID=07202534_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+07202534_mt	MFannot	tRNA	4293	4363	.	+	.	ID=07202534_mt:trnM(cat).2:tRNA;Parent=07202534_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4325..4327%2Caa:m)
+07202534_mt	MFannot	gene	4385	5738	.	+	.	ID=07202534_mt:rns;Name=rns
+07202534_mt	MFannot	rRNA	4385	5738	.	+	.	ID=07202534_mt:rns:rRNA;Parent=07202534_mt:rns;product=small subunit ribosomal RNA
+07202534_mt	MFannot	gene	5767	5838	.	+	.	ID=07202534_mt:trnI(gat);Name=trnI(gat)
+07202534_mt	MFannot	tRNA	5767	5838	.	+	.	ID=07202534_mt:trnI(gat):tRNA;Parent=07202534_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5800..5802%2Caa:i)
+07202534_mt	MFannot	gene	6413	7354	.	+	.	ID=07202534_mt:orf313;Name=orf313
+07202534_mt	MFannot	CDS	6413	7354	.	+	0	ID=07202534_mt:orf313:CDS;Parent=07202534_mt:orf313;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:6413..6415%2C aa : I)
+07202534_mt	MFannot	gene	5921	8405	.	+	.	ID=07202534_mt:cob;Name=cob
+07202534_mt	MFannot	CDS	5921	6410	.	+	0	ID=07202534_mt:cob:CDS;Parent=07202534_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+07202534_mt	MFannot	CDS	7729	8405	.	+	2	ID=07202534_mt:cob:CDS;Parent=07202534_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+07202534_mt	MFannot	exon	5921	6410	.	+	.	Parent=07202534_mt:cob;number=1
+07202534_mt	MFannot	exon	7729	8405	.	+	.	Parent=07202534_mt:cob;number=2
+07202534_mt	MFannot	intron	6411	7728	.	+	.	Parent=07202534_mt:cob;number=1;note=Group IA
+07202534_mt	MFannot	gene	8565	8636	.	+	.	ID=07202534_mt:trnR(tct);Name=trnR(tct)
+07202534_mt	MFannot	tRNA	8565	8636	.	+	.	ID=07202534_mt:trnR(tct):tRNA;Parent=07202534_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:8598..8600%2Caa:r)
+07202534_mt	MFannot	gene	8672	8743	.	+	.	ID=07202534_mt:trnV(tac);Name=trnV(tac)
+07202534_mt	MFannot	tRNA	8672	8743	.	+	.	ID=07202534_mt:trnV(tac):tRNA;Parent=07202534_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:8705..8707%2Caa:v)
+07202534_mt	MFannot	gene	8776	8846	.	+	.	ID=07202534_mt:trnW(tca);Name=trnW(tca)
+07202534_mt	MFannot	tRNA	8776	8846	.	+	.	ID=07202534_mt:trnW(tca):tRNA;Parent=07202534_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:8808..8810%2Caa:w)
+07202534_mt	MFannot	gene	8848	8919	.	+	.	ID=07202534_mt:trnF(gaa);Name=trnF(gaa)
+07202534_mt	MFannot	tRNA	8848	8919	.	+	.	ID=07202534_mt:trnF(gaa):tRNA;Parent=07202534_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:8881..8883%2Caa:f)
+07202534_mt	MFannot	gene	8929	9000	.	+	.	ID=07202534_mt:trnK(ttt);Name=trnK(ttt)
+07202534_mt	MFannot	tRNA	8929	9000	.	+	.	ID=07202534_mt:trnK(ttt):tRNA;Parent=07202534_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:8962..8964%2Caa:k)
+07202534_mt	MFannot	gene	9078	9887	.	+	.	ID=07202534_mt:cox3;Name=cox3
+07202534_mt	MFannot	CDS	9078	9887	.	+	0	ID=07202534_mt:cox3:CDS;Parent=07202534_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+07202534_mt	MFannot	gene	9919	12443	.	+	.	ID=07202534_mt:rnl;Name=rnl
+07202534_mt	MFannot	rRNA	9919	12443	.	+	.	ID=07202534_mt:rnl:rRNA;Parent=07202534_mt:rnl;product=large subunit ribosomal RNA
+07202534_mt	MFannot	gene	12572	12642	.	+	.	ID=07202534_mt:trnA(tgc);Name=trnA(tgc)
+07202534_mt	MFannot	tRNA	12572	12642	.	+	.	ID=07202534_mt:trnA(tgc):tRNA;Parent=07202534_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:12604..12606%2Caa:a)
+07202534_mt	MFannot	gene	12687	13427	.	+	.	ID=07202534_mt:cox2;Name=cox2
+07202534_mt	MFannot	CDS	12687	13427	.	+	0	ID=07202534_mt:cox2:CDS;Parent=07202534_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+07202534_mt	MFannot	gene	13413	13484	.	+	.	ID=07202534_mt:trnN(gtt);Name=trnN(gtt)
+07202534_mt	MFannot	tRNA	13413	13484	.	+	.	ID=07202534_mt:trnN(gtt):tRNA;Parent=07202534_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:13445..13447%2Caa:n)
+07202534_mt	MFannot	gene	13681	14121	.	+	.	ID=07202534_mt:nad6;Name=nad6
+07202534_mt	MFannot	CDS	13681	14121	.	+	0	ID=07202534_mt:nad6:CDS;Parent=07202534_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+07202534_mt	MFannot	gene	14121	15071	.	+	.	ID=07202534_mt:nad1;Name=nad1
+07202534_mt	MFannot	CDS	14121	15071	.	+	0	ID=07202534_mt:nad1:CDS;Parent=07202534_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+07202534_mt	MFannot	gene	15097	15176	.	+	.	ID=07202534_mt:trnL(taa);Name=trnL(taa)
+07202534_mt	MFannot	tRNA	15097	15176	.	+	.	ID=07202534_mt:trnL(taa):tRNA;Parent=07202534_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:15130..15132%2Caa:l)
+07202534_mt	MFannot	gene	15179	15262	.	+	.	ID=07202534_mt:trnY(gta);Name=trnY(gta)
+07202534_mt	MFannot	tRNA	15179	15262	.	+	.	ID=07202534_mt:trnY(gta):tRNA;Parent=07202534_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:15214..15216%2Caa:y)
+07202534_mt	MFannot	gene	15372	15443	.	+	.	ID=07202534_mt:trnH(gtg);Name=trnH(gtg)
+07202534_mt	MFannot	tRNA	15372	15443	.	+	.	ID=07202534_mt:trnH(gtg):tRNA;Parent=07202534_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:15405..15407%2Caa:h)
+07202534_mt	MFannot	gene	15445	15517	.	+	.	ID=07202534_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+07202534_mt	MFannot	tRNA	15445	15517	.	+	.	ID=07202534_mt:trnM(cat).3:tRNA;Parent=07202534_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:15479..15481%2Caa:m)
+07202534_mt	MFannot	gene	15645	15717	.	+	.	ID=07202534_mt:trnT(tgt);Name=trnT(tgt)
+07202534_mt	MFannot	tRNA	15645	15717	.	+	.	ID=07202534_mt:trnT(tgt):tRNA;Parent=07202534_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:15678..15680%2Caa:t)
+07202534_mt	MFannot	gene	15735	15805	.	+	.	ID=07202534_mt:trnE(ttc);Name=trnE(ttc)
+07202534_mt	MFannot	tRNA	15735	15805	.	+	.	ID=07202534_mt:trnE(ttc):tRNA;Parent=07202534_mt:trnE(ttc);product=Glutamate;anticodon=(pos:15767..15769%2Caa:e)
+07202534_mt	MFannot	gene	15850	15921	.	+	.	ID=07202534_mt:trnG(tcc);Name=trnG(tcc)
+07202534_mt	MFannot	tRNA	15850	15921	.	+	.	ID=07202534_mt:trnG(tcc):tRNA;Parent=07202534_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:15883..15885%2Caa:g)
+07202534_mt	MFannot	gene	15925	15997	.	+	.	ID=07202534_mt:trnC(gca);Name=trnC(gca)
+07202534_mt	MFannot	tRNA	15925	15997	.	+	.	ID=07202534_mt:trnC(gca):tRNA;Parent=07202534_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:15959..15961%2Caa:c)
+07202534_mt	MFannot	gene	16089	16161	.	+	.	ID=07202534_mt:trnP(tgg);Name=trnP(tgg)
+07202534_mt	MFannot	tRNA	16089	16161	.	+	.	ID=07202534_mt:trnP(tgg):tRNA;Parent=07202534_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:16122..16124%2Caa:p)
+07202534_mt	MFannot	gene	16254	16400	.	+	.	ID=07202534_mt:atp8;Name=atp8
+07202534_mt	MFannot	CDS	16254	16400	.	+	0	ID=07202534_mt:atp8:CDS;Parent=07202534_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+07202534_mt	MFannot	gene	16660	17403	.	+	.	ID=07202534_mt:atp6;Name=atp6
+07202534_mt	MFannot	CDS	16660	17403	.	+	0	ID=07202534_mt:atp6:CDS;Parent=07202534_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+07202534_mt	MFannot	gene	17659	17889	.	+	.	ID=07202534_mt:atp9;Name=atp9
+07202534_mt	MFannot	CDS	17659	17889	.	+	0	ID=07202534_mt:atp9:CDS;Parent=07202534_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+07202534_mt	MFannot	gene	18216	18461	.	+	.	ID=07202534_mt:nad4L;Name=nad4L
+07202534_mt	MFannot	CDS	18216	18461	.	+	0	ID=07202534_mt:nad4L:CDS;Parent=07202534_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+07202534_mt	MFannot	gene	19043	20062	.	+	.	ID=07202534_mt:orf339;Name=orf339
+07202534_mt	MFannot	CDS	19043	20062	.	+	0	ID=07202534_mt:orf339:CDS;Parent=07202534_mt:orf339;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19043..19045%2C aa : W)
+07202534_mt	MFannot	gene	18461	21358	.	+	.	ID=07202534_mt:nad5;Name=nad5
+07202534_mt	MFannot	CDS	18461	19042	.	+	0	ID=07202534_mt:nad5:CDS;Parent=07202534_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+07202534_mt	MFannot	CDS	20282	21358	.	+	0	ID=07202534_mt:nad5:CDS;Parent=07202534_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+07202534_mt	MFannot	exon	18461	19042	.	+	.	Parent=07202534_mt:nad5;number=1
+07202534_mt	MFannot	exon	20282	21358	.	+	.	Parent=07202534_mt:nad5;number=2
+07202534_mt	MFannot	intron	19043	20281	.	+	.	Parent=07202534_mt:nad5;number=1;note=Group IB
+07202534_mt	MFannot	gene	22338	23522	.	+	.	ID=07202534_mt:orf394;Name=orf394
+07202534_mt	MFannot	CDS	22338	23522	.	+	0	ID=07202534_mt:orf394:CDS;Parent=07202534_mt:orf394;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:22338..22340%2C aa : Q)
+07202534_mt	MFannot	gene	23861	24910	.	+	.	ID=07202534_mt:orf349;Name=orf349
+07202534_mt	MFannot	CDS	23861	24910	.	+	0	ID=07202534_mt:orf349:CDS;Parent=07202534_mt:orf349;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:23861..23863%2C aa : Q)
+07202534_mt	MFannot	gene	21612	25858	.	+	.	ID=07202534_mt:cox1;Name=cox1
+07202534_mt	MFannot	CDS	21612	22337	.	+	0	ID=07202534_mt:cox1:CDS;Parent=07202534_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+07202534_mt	MFannot	CDS	23714	23860	.	+	0	ID=07202534_mt:cox1:CDS;Parent=07202534_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+07202534_mt	MFannot	CDS	25112	25858	.	+	0	ID=07202534_mt:cox1:CDS;Parent=07202534_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+07202534_mt	MFannot	exon	21612	22337	.	+	.	Parent=07202534_mt:cox1;number=1
+07202534_mt	MFannot	exon	23714	23860	.	+	.	Parent=07202534_mt:cox1;number=2
+07202534_mt	MFannot	exon	25112	25858	.	+	.	Parent=07202534_mt:cox1;number=3
+07202534_mt	MFannot	intron	22338	23713	.	+	.	Parent=07202534_mt:cox1;number=1;note=Group IB
+07202534_mt	MFannot	intron	23861	25111	.	+	.	Parent=07202534_mt:cox1;number=2;note=Group IB

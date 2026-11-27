@@ -1,0 +1,106 @@
+##gff-version 3
+LOC11_mt	MFannot	gene	60	132	.	+	.	ID=LOC11_mt:trnQ(ttg);Name=trnQ(ttg)
+LOC11_mt	MFannot	tRNA	60	132	.	+	.	ID=LOC11_mt:trnQ(ttg):tRNA;Parent=LOC11_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+LOC11_mt	MFannot	gene	243	314	.	+	.	ID=LOC11_mt:trnD(gtc);Name=trnD(gtc)
+LOC11_mt	MFannot	tRNA	243	314	.	+	.	ID=LOC11_mt:trnD(gtc):tRNA;Parent=LOC11_mt:trnD(gtc);product=Aspartate;anticodon=(pos:275..277%2Caa:d)
+LOC11_mt	MFannot	gene	319	403	.	+	.	ID=LOC11_mt:trnS(gct);Name=trnS(gct)
+LOC11_mt	MFannot	tRNA	319	403	.	+	.	ID=LOC11_mt:trnS(gct):tRNA;Parent=LOC11_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:354..356%2Caa:s)
+LOC11_mt	MFannot	gene	463	534	.	+	.	ID=LOC11_mt:trnR(acg);Name=trnR(acg)
+LOC11_mt	MFannot	tRNA	463	534	.	+	.	ID=LOC11_mt:trnR(acg):tRNA;Parent=LOC11_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:496..498%2Caa:r)
+LOC11_mt	MFannot	gene	605	1990	.	+	.	ID=LOC11_mt:nad2;Name=nad2
+LOC11_mt	MFannot	CDS	605	1990	.	+	0	ID=LOC11_mt:nad2:CDS;Parent=LOC11_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+LOC11_mt	MFannot	gene	1990	2376	.	+	.	ID=LOC11_mt:nad3;Name=nad3
+LOC11_mt	MFannot	CDS	1990	2376	.	+	0	ID=LOC11_mt:nad3:CDS;Parent=LOC11_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+LOC11_mt	MFannot	gene	2490	2572	.	+	.	ID=LOC11_mt:trnS(tga);Name=trnS(tga)
+LOC11_mt	MFannot	tRNA	2490	2572	.	+	.	ID=LOC11_mt:trnS(tga):tRNA;Parent=LOC11_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2524..2526%2Caa:s)
+LOC11_mt	MFannot	gene	2648	2727	.	+	.	ID=LOC11_mt:trnL(tag);Name=trnL(tag)
+LOC11_mt	MFannot	tRNA	2648	2727	.	+	.	ID=LOC11_mt:trnL(tag):tRNA;Parent=LOC11_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2682..2684%2Caa:l)
+LOC11_mt	MFannot	gene	2781	4172	.	+	.	ID=LOC11_mt:nad4;Name=nad4
+LOC11_mt	MFannot	CDS	2781	4172	.	+	0	ID=LOC11_mt:nad4:CDS;Parent=LOC11_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+LOC11_mt	MFannot	gene	4172	4243	.	+	.	ID=LOC11_mt:trnM(cat);Name=trnM(cat);note=copy 1
+LOC11_mt	MFannot	tRNA	4172	4243	.	+	.	ID=LOC11_mt:trnM(cat):tRNA;Parent=LOC11_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4204..4206%2Caa:m)
+LOC11_mt	MFannot	gene	4330	4400	.	+	.	ID=LOC11_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+LOC11_mt	MFannot	tRNA	4330	4400	.	+	.	ID=LOC11_mt:trnM(cat).2:tRNA;Parent=LOC11_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4362..4364%2Caa:m)
+LOC11_mt	MFannot	gene	4422	5775	.	+	.	ID=LOC11_mt:rns;Name=rns
+LOC11_mt	MFannot	rRNA	4422	5775	.	+	.	ID=LOC11_mt:rns:rRNA;Parent=LOC11_mt:rns;product=small subunit ribosomal RNA
+LOC11_mt	MFannot	gene	5806	5877	.	+	.	ID=LOC11_mt:trnI(gat);Name=trnI(gat)
+LOC11_mt	MFannot	tRNA	5806	5877	.	+	.	ID=LOC11_mt:trnI(gat):tRNA;Parent=LOC11_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5839..5841%2Caa:i)
+LOC11_mt	MFannot	gene	6453	7394	.	+	.	ID=LOC11_mt:orf313;Name=orf313
+LOC11_mt	MFannot	CDS	6453	7394	.	+	0	ID=LOC11_mt:orf313:CDS;Parent=LOC11_mt:orf313;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:6453..6455%2C aa : I)
+LOC11_mt	MFannot	gene	5961	8445	.	+	.	ID=LOC11_mt:cob;Name=cob
+LOC11_mt	MFannot	CDS	5961	6450	.	+	0	ID=LOC11_mt:cob:CDS;Parent=LOC11_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+LOC11_mt	MFannot	CDS	7769	8445	.	+	2	ID=LOC11_mt:cob:CDS;Parent=LOC11_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+LOC11_mt	MFannot	exon	5961	6450	.	+	.	Parent=LOC11_mt:cob;number=1
+LOC11_mt	MFannot	exon	7769	8445	.	+	.	Parent=LOC11_mt:cob;number=2
+LOC11_mt	MFannot	intron	6451	7768	.	+	.	Parent=LOC11_mt:cob;number=1;note=Group IA
+LOC11_mt	MFannot	gene	8604	8675	.	+	.	ID=LOC11_mt:trnR(tct);Name=trnR(tct)
+LOC11_mt	MFannot	tRNA	8604	8675	.	+	.	ID=LOC11_mt:trnR(tct):tRNA;Parent=LOC11_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:8637..8639%2Caa:r)
+LOC11_mt	MFannot	gene	8711	8782	.	+	.	ID=LOC11_mt:trnV(tac);Name=trnV(tac)
+LOC11_mt	MFannot	tRNA	8711	8782	.	+	.	ID=LOC11_mt:trnV(tac):tRNA;Parent=LOC11_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:8744..8746%2Caa:v)
+LOC11_mt	MFannot	gene	8815	8885	.	+	.	ID=LOC11_mt:trnW(tca);Name=trnW(tca)
+LOC11_mt	MFannot	tRNA	8815	8885	.	+	.	ID=LOC11_mt:trnW(tca):tRNA;Parent=LOC11_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:8847..8849%2Caa:w)
+LOC11_mt	MFannot	gene	8887	8958	.	+	.	ID=LOC11_mt:trnF(gaa);Name=trnF(gaa)
+LOC11_mt	MFannot	tRNA	8887	8958	.	+	.	ID=LOC11_mt:trnF(gaa):tRNA;Parent=LOC11_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:8920..8922%2Caa:f)
+LOC11_mt	MFannot	gene	8968	9039	.	+	.	ID=LOC11_mt:trnK(ttt);Name=trnK(ttt)
+LOC11_mt	MFannot	tRNA	8968	9039	.	+	.	ID=LOC11_mt:trnK(ttt):tRNA;Parent=LOC11_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:9001..9003%2Caa:k)
+LOC11_mt	MFannot	gene	9117	9926	.	+	.	ID=LOC11_mt:cox3;Name=cox3
+LOC11_mt	MFannot	CDS	9117	9926	.	+	0	ID=LOC11_mt:cox3:CDS;Parent=LOC11_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+LOC11_mt	MFannot	gene	9958	12478	.	+	.	ID=LOC11_mt:rnl;Name=rnl
+LOC11_mt	MFannot	rRNA	9958	12478	.	+	.	ID=LOC11_mt:rnl:rRNA;Parent=LOC11_mt:rnl;product=large subunit ribosomal RNA
+LOC11_mt	MFannot	gene	12612	12682	.	+	.	ID=LOC11_mt:trnA(tgc);Name=trnA(tgc)
+LOC11_mt	MFannot	tRNA	12612	12682	.	+	.	ID=LOC11_mt:trnA(tgc):tRNA;Parent=LOC11_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:12644..12646%2Caa:a)
+LOC11_mt	MFannot	gene	12727	13467	.	+	.	ID=LOC11_mt:cox2;Name=cox2
+LOC11_mt	MFannot	CDS	12727	13467	.	+	0	ID=LOC11_mt:cox2:CDS;Parent=LOC11_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+LOC11_mt	MFannot	gene	13453	13524	.	+	.	ID=LOC11_mt:trnN(gtt);Name=trnN(gtt)
+LOC11_mt	MFannot	tRNA	13453	13524	.	+	.	ID=LOC11_mt:trnN(gtt):tRNA;Parent=LOC11_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:13485..13487%2Caa:n)
+LOC11_mt	MFannot	gene	13729	14169	.	+	.	ID=LOC11_mt:nad6;Name=nad6
+LOC11_mt	MFannot	CDS	13729	14169	.	+	0	ID=LOC11_mt:nad6:CDS;Parent=LOC11_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+LOC11_mt	MFannot	gene	14169	15119	.	+	.	ID=LOC11_mt:nad1;Name=nad1
+LOC11_mt	MFannot	CDS	14169	15119	.	+	0	ID=LOC11_mt:nad1:CDS;Parent=LOC11_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+LOC11_mt	MFannot	gene	15145	15224	.	+	.	ID=LOC11_mt:trnL(taa);Name=trnL(taa)
+LOC11_mt	MFannot	tRNA	15145	15224	.	+	.	ID=LOC11_mt:trnL(taa):tRNA;Parent=LOC11_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:15178..15180%2Caa:l)
+LOC11_mt	MFannot	gene	15227	15310	.	+	.	ID=LOC11_mt:trnY(gta);Name=trnY(gta)
+LOC11_mt	MFannot	tRNA	15227	15310	.	+	.	ID=LOC11_mt:trnY(gta):tRNA;Parent=LOC11_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:15262..15264%2Caa:y)
+LOC11_mt	MFannot	gene	15420	15491	.	+	.	ID=LOC11_mt:trnH(gtg);Name=trnH(gtg)
+LOC11_mt	MFannot	tRNA	15420	15491	.	+	.	ID=LOC11_mt:trnH(gtg):tRNA;Parent=LOC11_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:15453..15455%2Caa:h)
+LOC11_mt	MFannot	gene	15493	15565	.	+	.	ID=LOC11_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+LOC11_mt	MFannot	tRNA	15493	15565	.	+	.	ID=LOC11_mt:trnM(cat).3:tRNA;Parent=LOC11_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:15527..15529%2Caa:m)
+LOC11_mt	MFannot	gene	15694	15766	.	+	.	ID=LOC11_mt:trnT(tgt);Name=trnT(tgt)
+LOC11_mt	MFannot	tRNA	15694	15766	.	+	.	ID=LOC11_mt:trnT(tgt):tRNA;Parent=LOC11_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:15727..15729%2Caa:t)
+LOC11_mt	MFannot	gene	15787	15857	.	+	.	ID=LOC11_mt:trnE(ttc);Name=trnE(ttc)
+LOC11_mt	MFannot	tRNA	15787	15857	.	+	.	ID=LOC11_mt:trnE(ttc):tRNA;Parent=LOC11_mt:trnE(ttc);product=Glutamate;anticodon=(pos:15819..15821%2Caa:e)
+LOC11_mt	MFannot	gene	15902	15973	.	+	.	ID=LOC11_mt:trnG(tcc);Name=trnG(tcc)
+LOC11_mt	MFannot	tRNA	15902	15973	.	+	.	ID=LOC11_mt:trnG(tcc):tRNA;Parent=LOC11_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:15935..15937%2Caa:g)
+LOC11_mt	MFannot	gene	15977	16049	.	+	.	ID=LOC11_mt:trnC(gca);Name=trnC(gca)
+LOC11_mt	MFannot	tRNA	15977	16049	.	+	.	ID=LOC11_mt:trnC(gca):tRNA;Parent=LOC11_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:16011..16013%2Caa:c)
+LOC11_mt	MFannot	gene	16141	16213	.	+	.	ID=LOC11_mt:trnP(tgg);Name=trnP(tgg)
+LOC11_mt	MFannot	tRNA	16141	16213	.	+	.	ID=LOC11_mt:trnP(tgg):tRNA;Parent=LOC11_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:16174..16176%2Caa:p)
+LOC11_mt	MFannot	gene	16306	16452	.	+	.	ID=LOC11_mt:atp8;Name=atp8
+LOC11_mt	MFannot	CDS	16306	16452	.	+	0	ID=LOC11_mt:atp8:CDS;Parent=LOC11_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+LOC11_mt	MFannot	gene	16712	17455	.	+	.	ID=LOC11_mt:atp6;Name=atp6
+LOC11_mt	MFannot	CDS	16712	17455	.	+	0	ID=LOC11_mt:atp6:CDS;Parent=LOC11_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+LOC11_mt	MFannot	gene	17669	17899	.	+	.	ID=LOC11_mt:atp9;Name=atp9
+LOC11_mt	MFannot	CDS	17669	17899	.	+	0	ID=LOC11_mt:atp9:CDS;Parent=LOC11_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+LOC11_mt	MFannot	gene	18226	18471	.	+	.	ID=LOC11_mt:nad4L;Name=nad4L
+LOC11_mt	MFannot	CDS	18226	18471	.	+	0	ID=LOC11_mt:nad4L:CDS;Parent=LOC11_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+LOC11_mt	MFannot	gene	19053	20072	.	+	.	ID=LOC11_mt:orf339;Name=orf339
+LOC11_mt	MFannot	CDS	19053	20072	.	+	0	ID=LOC11_mt:orf339:CDS;Parent=LOC11_mt:orf339;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19053..19055%2C aa : W)
+LOC11_mt	MFannot	gene	18471	21368	.	+	.	ID=LOC11_mt:nad5;Name=nad5
+LOC11_mt	MFannot	CDS	18471	19052	.	+	0	ID=LOC11_mt:nad5:CDS;Parent=LOC11_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+LOC11_mt	MFannot	CDS	20292	21368	.	+	0	ID=LOC11_mt:nad5:CDS;Parent=LOC11_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+LOC11_mt	MFannot	exon	18471	19052	.	+	.	Parent=LOC11_mt:nad5;number=1
+LOC11_mt	MFannot	exon	20292	21368	.	+	.	Parent=LOC11_mt:nad5;number=2
+LOC11_mt	MFannot	intron	19053	20291	.	+	.	Parent=LOC11_mt:nad5;number=1;note=Group IB
+LOC11_mt	MFannot	gene	22339	23376	.	+	.	ID=LOC11_mt:orf345;Name=orf345
+LOC11_mt	MFannot	CDS	22339	23376	.	+	0	ID=LOC11_mt:orf345:CDS;Parent=LOC11_mt:orf345;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:22339..22341%2C aa : K)
+LOC11_mt	MFannot	gene	24191	25354	.	+	.	ID=LOC11_mt:orf387;Name=orf387
+LOC11_mt	MFannot	CDS	24191	25354	.	+	0	ID=LOC11_mt:orf387:CDS;Parent=LOC11_mt:orf387;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:24191..24193%2C aa : Q)
+LOC11_mt	MFannot	gene	21622	26438	.	+	.	ID=LOC11_mt:cox1;Name=cox1
+LOC11_mt	MFannot	CDS	21622	22336	.	+	0	ID=LOC11_mt:cox1:CDS;Parent=LOC11_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC11_mt	MFannot	CDS	24180	24190	.	+	2	ID=LOC11_mt:cox1:CDS;Parent=LOC11_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC11_mt	MFannot	CDS	25545	26438	.	+	0	ID=LOC11_mt:cox1:CDS;Parent=LOC11_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC11_mt	MFannot	exon	21622	22336	.	+	.	Parent=LOC11_mt:cox1;number=1
+LOC11_mt	MFannot	exon	24180	24190	.	+	.	Parent=LOC11_mt:cox1;number=2
+LOC11_mt	MFannot	exon	25545	26438	.	+	.	Parent=LOC11_mt:cox1;number=3
+LOC11_mt	MFannot	intron	22337	24179	.	+	.	Parent=LOC11_mt:cox1;number=1;note=Group ID
+LOC11_mt	MFannot	intron	24191	25544	.	+	.	Parent=LOC11_mt:cox1;number=2;note=Group IB

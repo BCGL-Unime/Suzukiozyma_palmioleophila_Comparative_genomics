@@ -1,0 +1,94 @@
+##gff-version 3
+LOC15_mt	MFannot	gene	60	132	.	+	.	ID=LOC15_mt:trnQ(ttg);Name=trnQ(ttg)
+LOC15_mt	MFannot	tRNA	60	132	.	+	.	ID=LOC15_mt:trnQ(ttg):tRNA;Parent=LOC15_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+LOC15_mt	MFannot	gene	242	313	.	+	.	ID=LOC15_mt:trnD(gtc);Name=trnD(gtc)
+LOC15_mt	MFannot	tRNA	242	313	.	+	.	ID=LOC15_mt:trnD(gtc):tRNA;Parent=LOC15_mt:trnD(gtc);product=Aspartate;anticodon=(pos:274..276%2Caa:d)
+LOC15_mt	MFannot	gene	318	402	.	+	.	ID=LOC15_mt:trnS(gct);Name=trnS(gct)
+LOC15_mt	MFannot	tRNA	318	402	.	+	.	ID=LOC15_mt:trnS(gct):tRNA;Parent=LOC15_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:353..355%2Caa:s)
+LOC15_mt	MFannot	gene	464	535	.	+	.	ID=LOC15_mt:trnR(acg);Name=trnR(acg)
+LOC15_mt	MFannot	tRNA	464	535	.	+	.	ID=LOC15_mt:trnR(acg):tRNA;Parent=LOC15_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:497..499%2Caa:r)
+LOC15_mt	MFannot	gene	606	1991	.	+	.	ID=LOC15_mt:nad2;Name=nad2
+LOC15_mt	MFannot	CDS	606	1991	.	+	0	ID=LOC15_mt:nad2:CDS;Parent=LOC15_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+LOC15_mt	MFannot	gene	1991	2377	.	+	.	ID=LOC15_mt:nad3;Name=nad3
+LOC15_mt	MFannot	CDS	1991	2377	.	+	0	ID=LOC15_mt:nad3:CDS;Parent=LOC15_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+LOC15_mt	MFannot	gene	2490	2572	.	+	.	ID=LOC15_mt:trnS(tga);Name=trnS(tga)
+LOC15_mt	MFannot	tRNA	2490	2572	.	+	.	ID=LOC15_mt:trnS(tga):tRNA;Parent=LOC15_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2524..2526%2Caa:s)
+LOC15_mt	MFannot	gene	2622	2701	.	+	.	ID=LOC15_mt:trnL(tag);Name=trnL(tag)
+LOC15_mt	MFannot	tRNA	2622	2701	.	+	.	ID=LOC15_mt:trnL(tag):tRNA;Parent=LOC15_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2656..2658%2Caa:l)
+LOC15_mt	MFannot	gene	2755	4143	.	+	.	ID=LOC15_mt:nad4;Name=nad4
+LOC15_mt	MFannot	CDS	2755	4143	.	+	0	ID=LOC15_mt:nad4:CDS;Parent=LOC15_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+LOC15_mt	MFannot	gene	4147	4218	.	+	.	ID=LOC15_mt:trnM(cat);Name=trnM(cat);note=copy 1
+LOC15_mt	MFannot	tRNA	4147	4218	.	+	.	ID=LOC15_mt:trnM(cat):tRNA;Parent=LOC15_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4179..4181%2Caa:m)
+LOC15_mt	MFannot	gene	4262	4332	.	+	.	ID=LOC15_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+LOC15_mt	MFannot	tRNA	4262	4332	.	+	.	ID=LOC15_mt:trnM(cat).2:tRNA;Parent=LOC15_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4294..4296%2Caa:m)
+LOC15_mt	MFannot	gene	4354	5706	.	+	.	ID=LOC15_mt:rns;Name=rns
+LOC15_mt	MFannot	rRNA	4354	5706	.	+	.	ID=LOC15_mt:rns:rRNA;Parent=LOC15_mt:rns;product=small subunit ribosomal RNA
+LOC15_mt	MFannot	gene	5734	5805	.	+	.	ID=LOC15_mt:trnI(gat);Name=trnI(gat)
+LOC15_mt	MFannot	tRNA	5734	5805	.	+	.	ID=LOC15_mt:trnI(gat):tRNA;Parent=LOC15_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5767..5769%2Caa:i)
+LOC15_mt	MFannot	gene	5926	7089	.	+	.	ID=LOC15_mt:cob;Name=cob
+LOC15_mt	MFannot	CDS	5926	7089	.	+	0	ID=LOC15_mt:cob:CDS;Parent=LOC15_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+LOC15_mt	MFannot	gene	7252	7323	.	+	.	ID=LOC15_mt:trnR(tct);Name=trnR(tct)
+LOC15_mt	MFannot	tRNA	7252	7323	.	+	.	ID=LOC15_mt:trnR(tct):tRNA;Parent=LOC15_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:7285..7287%2Caa:r)
+LOC15_mt	MFannot	gene	7359	7430	.	+	.	ID=LOC15_mt:trnV(tac);Name=trnV(tac)
+LOC15_mt	MFannot	tRNA	7359	7430	.	+	.	ID=LOC15_mt:trnV(tac):tRNA;Parent=LOC15_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:7392..7394%2Caa:v)
+LOC15_mt	MFannot	gene	7463	7533	.	+	.	ID=LOC15_mt:trnW(tca);Name=trnW(tca)
+LOC15_mt	MFannot	tRNA	7463	7533	.	+	.	ID=LOC15_mt:trnW(tca):tRNA;Parent=LOC15_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:7495..7497%2Caa:w)
+LOC15_mt	MFannot	gene	7535	7606	.	+	.	ID=LOC15_mt:trnF(gaa);Name=trnF(gaa)
+LOC15_mt	MFannot	tRNA	7535	7606	.	+	.	ID=LOC15_mt:trnF(gaa):tRNA;Parent=LOC15_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:7568..7570%2Caa:f)
+LOC15_mt	MFannot	gene	7616	7687	.	+	.	ID=LOC15_mt:trnK(ttt);Name=trnK(ttt)
+LOC15_mt	MFannot	tRNA	7616	7687	.	+	.	ID=LOC15_mt:trnK(ttt):tRNA;Parent=LOC15_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:7649..7651%2Caa:k)
+LOC15_mt	MFannot	gene	7769	8578	.	+	.	ID=LOC15_mt:cox3;Name=cox3
+LOC15_mt	MFannot	CDS	7769	8578	.	+	0	ID=LOC15_mt:cox3:CDS;Parent=LOC15_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+LOC15_mt	MFannot	gene	8616	11133	.	+	.	ID=LOC15_mt:rnl;Name=rnl
+LOC15_mt	MFannot	rRNA	8616	11133	.	+	.	ID=LOC15_mt:rnl:rRNA;Parent=LOC15_mt:rnl;product=large subunit ribosomal RNA
+LOC15_mt	MFannot	gene	11264	11334	.	+	.	ID=LOC15_mt:trnA(tgc);Name=trnA(tgc)
+LOC15_mt	MFannot	tRNA	11264	11334	.	+	.	ID=LOC15_mt:trnA(tgc):tRNA;Parent=LOC15_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:11296..11298%2Caa:a)
+LOC15_mt	MFannot	gene	11379	12119	.	+	.	ID=LOC15_mt:cox2;Name=cox2
+LOC15_mt	MFannot	CDS	11379	12119	.	+	0	ID=LOC15_mt:cox2:CDS;Parent=LOC15_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+LOC15_mt	MFannot	gene	12105	12176	.	+	.	ID=LOC15_mt:trnN(gtt);Name=trnN(gtt)
+LOC15_mt	MFannot	tRNA	12105	12176	.	+	.	ID=LOC15_mt:trnN(gtt):tRNA;Parent=LOC15_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:12137..12139%2Caa:n)
+LOC15_mt	MFannot	gene	12374	12814	.	+	.	ID=LOC15_mt:nad6;Name=nad6
+LOC15_mt	MFannot	CDS	12374	12814	.	+	0	ID=LOC15_mt:nad6:CDS;Parent=LOC15_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+LOC15_mt	MFannot	gene	12814	13770	.	+	.	ID=LOC15_mt:nad1;Name=nad1
+LOC15_mt	MFannot	CDS	12814	13770	.	+	0	ID=LOC15_mt:nad1:CDS;Parent=LOC15_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+LOC15_mt	MFannot	gene	13796	13875	.	+	.	ID=LOC15_mt:trnL(taa);Name=trnL(taa)
+LOC15_mt	MFannot	tRNA	13796	13875	.	+	.	ID=LOC15_mt:trnL(taa):tRNA;Parent=LOC15_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:13829..13831%2Caa:l)
+LOC15_mt	MFannot	gene	13878	13961	.	+	.	ID=LOC15_mt:trnY(gta);Name=trnY(gta)
+LOC15_mt	MFannot	tRNA	13878	13961	.	+	.	ID=LOC15_mt:trnY(gta):tRNA;Parent=LOC15_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:13913..13915%2Caa:y)
+LOC15_mt	MFannot	gene	14066	14137	.	+	.	ID=LOC15_mt:trnH(gtg);Name=trnH(gtg)
+LOC15_mt	MFannot	tRNA	14066	14137	.	+	.	ID=LOC15_mt:trnH(gtg):tRNA;Parent=LOC15_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:14099..14101%2Caa:h)
+LOC15_mt	MFannot	gene	14139	14211	.	+	.	ID=LOC15_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+LOC15_mt	MFannot	tRNA	14139	14211	.	+	.	ID=LOC15_mt:trnM(cat).3:tRNA;Parent=LOC15_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:14173..14175%2Caa:m)
+LOC15_mt	MFannot	gene	14333	14405	.	+	.	ID=LOC15_mt:trnT(tgt);Name=trnT(tgt)
+LOC15_mt	MFannot	tRNA	14333	14405	.	+	.	ID=LOC15_mt:trnT(tgt):tRNA;Parent=LOC15_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:14366..14368%2Caa:t)
+LOC15_mt	MFannot	gene	14423	14493	.	+	.	ID=LOC15_mt:trnE(ttc);Name=trnE(ttc)
+LOC15_mt	MFannot	tRNA	14423	14493	.	+	.	ID=LOC15_mt:trnE(ttc):tRNA;Parent=LOC15_mt:trnE(ttc);product=Glutamate;anticodon=(pos:14455..14457%2Caa:e)
+LOC15_mt	MFannot	gene	14536	14607	.	+	.	ID=LOC15_mt:trnG(tcc);Name=trnG(tcc)
+LOC15_mt	MFannot	tRNA	14536	14607	.	+	.	ID=LOC15_mt:trnG(tcc):tRNA;Parent=LOC15_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:14569..14571%2Caa:g)
+LOC15_mt	MFannot	gene	14611	14683	.	+	.	ID=LOC15_mt:trnC(gca);Name=trnC(gca)
+LOC15_mt	MFannot	tRNA	14611	14683	.	+	.	ID=LOC15_mt:trnC(gca):tRNA;Parent=LOC15_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:14645..14647%2Caa:c)
+LOC15_mt	MFannot	gene	14779	14851	.	+	.	ID=LOC15_mt:trnP(tgg);Name=trnP(tgg)
+LOC15_mt	MFannot	tRNA	14779	14851	.	+	.	ID=LOC15_mt:trnP(tgg):tRNA;Parent=LOC15_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:14812..14814%2Caa:p)
+LOC15_mt	MFannot	gene	14944	15090	.	+	.	ID=LOC15_mt:atp8;Name=atp8
+LOC15_mt	MFannot	CDS	14944	15090	.	+	0	ID=LOC15_mt:atp8:CDS;Parent=LOC15_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+LOC15_mt	MFannot	gene	15350	16093	.	+	.	ID=LOC15_mt:atp6;Name=atp6
+LOC15_mt	MFannot	CDS	15350	16093	.	+	0	ID=LOC15_mt:atp6:CDS;Parent=LOC15_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+LOC15_mt	MFannot	gene	16295	16525	.	+	.	ID=LOC15_mt:atp9;Name=atp9
+LOC15_mt	MFannot	CDS	16295	16525	.	+	0	ID=LOC15_mt:atp9:CDS;Parent=LOC15_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+LOC15_mt	MFannot	gene	16814	17059	.	+	.	ID=LOC15_mt:nad4L;Name=nad4L
+LOC15_mt	MFannot	CDS	16814	17059	.	+	0	ID=LOC15_mt:nad4L:CDS;Parent=LOC15_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+LOC15_mt	MFannot	gene	17059	18717	.	+	.	ID=LOC15_mt:nad5;Name=nad5
+LOC15_mt	MFannot	CDS	17059	18717	.	+	0	ID=LOC15_mt:nad5:CDS;Parent=LOC15_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+LOC15_mt	MFannot	gene	19683	20879	.	+	.	ID=LOC15_mt:orf398;Name=orf398
+LOC15_mt	MFannot	CDS	19683	20879	.	+	0	ID=LOC15_mt:orf398:CDS;Parent=LOC15_mt:orf398;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19683..19685%2C aa : Q)
+LOC15_mt	MFannot	gene	21115	22173	.	+	.	ID=LOC15_mt:orf352;Name=orf352
+LOC15_mt	MFannot	CDS	21115	22173	.	+	0	ID=LOC15_mt:orf352:CDS;Parent=LOC15_mt:orf352;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:21115..21117%2C aa : Q)
+LOC15_mt	MFannot	gene	18957	23045	.	+	.	ID=LOC15_mt:cox1;Name=cox1
+LOC15_mt	MFannot	CDS	18957	19682	.	+	0	ID=LOC15_mt:cox1:CDS;Parent=LOC15_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC15_mt	MFannot	CDS	20968	21114	.	+	0	ID=LOC15_mt:cox1:CDS;Parent=LOC15_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC15_mt	MFannot	CDS	22299	23045	.	+	0	ID=LOC15_mt:cox1:CDS;Parent=LOC15_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+LOC15_mt	MFannot	exon	18957	19682	.	+	.	Parent=LOC15_mt:cox1;number=1
+LOC15_mt	MFannot	exon	20968	21114	.	+	.	Parent=LOC15_mt:cox1;number=2
+LOC15_mt	MFannot	exon	22299	23045	.	+	.	Parent=LOC15_mt:cox1;number=3
+LOC15_mt	MFannot	intron	19683	20967	.	+	.	Parent=LOC15_mt:cox1;number=1;note=Group IB
+LOC15_mt	MFannot	intron	21115	22298	.	+	.	Parent=LOC15_mt:cox1;number=2;note=Group IB

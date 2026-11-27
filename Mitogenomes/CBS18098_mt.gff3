@@ -1,0 +1,94 @@
+##gff-version 3
+CBS18098_mt	MFannot	gene	60	132	.	+	.	ID=CBS18098_mt:trnQ(ttg);Name=trnQ(ttg)
+CBS18098_mt	MFannot	tRNA	60	132	.	+	.	ID=CBS18098_mt:trnQ(ttg):tRNA;Parent=CBS18098_mt:trnQ(ttg);product=transfer RNA Glutamine;anticodon=(pos:93..95%2Caa:q)
+CBS18098_mt	MFannot	gene	233	304	.	+	.	ID=CBS18098_mt:trnD(gtc);Name=trnD(gtc)
+CBS18098_mt	MFannot	tRNA	233	304	.	+	.	ID=CBS18098_mt:trnD(gtc):tRNA;Parent=CBS18098_mt:trnD(gtc);product=Aspartate;anticodon=(pos:265..267%2Caa:d)
+CBS18098_mt	MFannot	gene	309	393	.	+	.	ID=CBS18098_mt:trnS(gct);Name=trnS(gct)
+CBS18098_mt	MFannot	tRNA	309	393	.	+	.	ID=CBS18098_mt:trnS(gct):tRNA;Parent=CBS18098_mt:trnS(gct);product=transfer RNA Serine;anticodon=(pos:344..346%2Caa:s)
+CBS18098_mt	MFannot	gene	453	524	.	+	.	ID=CBS18098_mt:trnR(acg);Name=trnR(acg)
+CBS18098_mt	MFannot	tRNA	453	524	.	+	.	ID=CBS18098_mt:trnR(acg):tRNA;Parent=CBS18098_mt:trnR(acg);product=transfer RNA Arginine;anticodon=(pos:486..488%2Caa:r)
+CBS18098_mt	MFannot	gene	595	1980	.	+	.	ID=CBS18098_mt:nad2;Name=nad2
+CBS18098_mt	MFannot	CDS	595	1980	.	+	0	ID=CBS18098_mt:nad2:CDS;Parent=CBS18098_mt:nad2;product=NADH dehydrogenase subunit 2;EC_number=1.6.5.3
+CBS18098_mt	MFannot	gene	1980	2366	.	+	.	ID=CBS18098_mt:nad3;Name=nad3
+CBS18098_mt	MFannot	CDS	1980	2366	.	+	0	ID=CBS18098_mt:nad3:CDS;Parent=CBS18098_mt:nad3;product=NADH dehydrogenase subunit 3;EC_number=1.6.5.3
+CBS18098_mt	MFannot	gene	2480	2562	.	+	.	ID=CBS18098_mt:trnS(tga);Name=trnS(tga)
+CBS18098_mt	MFannot	tRNA	2480	2562	.	+	.	ID=CBS18098_mt:trnS(tga):tRNA;Parent=CBS18098_mt:trnS(tga);product=transfer RNA Serine;anticodon=(pos:2514..2516%2Caa:s)
+CBS18098_mt	MFannot	gene	2645	2724	.	+	.	ID=CBS18098_mt:trnL(tag);Name=trnL(tag)
+CBS18098_mt	MFannot	tRNA	2645	2724	.	+	.	ID=CBS18098_mt:trnL(tag):tRNA;Parent=CBS18098_mt:trnL(tag);product=transfer RNA Leucine;anticodon=(pos:2679..2681%2Caa:l)
+CBS18098_mt	MFannot	gene	2778	4166	.	+	.	ID=CBS18098_mt:nad4;Name=nad4
+CBS18098_mt	MFannot	CDS	2778	4166	.	+	0	ID=CBS18098_mt:nad4:CDS;Parent=CBS18098_mt:nad4;product=NADH dehydrogenase subunit 4;EC_number=1.6.5.3
+CBS18098_mt	MFannot	gene	4170	4241	.	+	.	ID=CBS18098_mt:trnM(cat);Name=trnM(cat);note=copy 1
+CBS18098_mt	MFannot	tRNA	4170	4241	.	+	.	ID=CBS18098_mt:trnM(cat):tRNA;Parent=CBS18098_mt:trnM(cat);product=transfer RNA Methionine;anticodon=(pos:4202..4204%2Caa:m)
+CBS18098_mt	MFannot	gene	4322	4392	.	+	.	ID=CBS18098_mt:trnM(cat).2;Name=trnM(cat);note=copy 2
+CBS18098_mt	MFannot	tRNA	4322	4392	.	+	.	ID=CBS18098_mt:trnM(cat).2:tRNA;Parent=CBS18098_mt:trnM(cat).2;product=transfer RNA Methionine;anticodon=(pos:4354..4356%2Caa:m)
+CBS18098_mt	MFannot	gene	4414	5767	.	+	.	ID=CBS18098_mt:rns;Name=rns
+CBS18098_mt	MFannot	rRNA	4414	5767	.	+	.	ID=CBS18098_mt:rns:rRNA;Parent=CBS18098_mt:rns;product=small subunit ribosomal RNA
+CBS18098_mt	MFannot	gene	5798	5869	.	+	.	ID=CBS18098_mt:trnI(gat);Name=trnI(gat)
+CBS18098_mt	MFannot	tRNA	5798	5869	.	+	.	ID=CBS18098_mt:trnI(gat):tRNA;Parent=CBS18098_mt:trnI(gat);product=transfer RNA Isoleucine;anticodon=(pos:5831..5833%2Caa:i)
+CBS18098_mt	MFannot	gene	5954	7120	.	+	.	ID=CBS18098_mt:cob;Name=cob
+CBS18098_mt	MFannot	CDS	5954	7120	.	+	0	ID=CBS18098_mt:cob:CDS;Parent=CBS18098_mt:cob;product=apocytochrome b;EC_number=1.10.2.2
+CBS18098_mt	MFannot	gene	7274	7345	.	+	.	ID=CBS18098_mt:trnR(tct);Name=trnR(tct)
+CBS18098_mt	MFannot	tRNA	7274	7345	.	+	.	ID=CBS18098_mt:trnR(tct):tRNA;Parent=CBS18098_mt:trnR(tct);product=transfer RNA Arginine;anticodon=(pos:7307..7309%2Caa:r)
+CBS18098_mt	MFannot	gene	7381	7452	.	+	.	ID=CBS18098_mt:trnV(tac);Name=trnV(tac)
+CBS18098_mt	MFannot	tRNA	7381	7452	.	+	.	ID=CBS18098_mt:trnV(tac):tRNA;Parent=CBS18098_mt:trnV(tac);product=transfer RNA Valine;anticodon=(pos:7414..7416%2Caa:v)
+CBS18098_mt	MFannot	gene	7485	7555	.	+	.	ID=CBS18098_mt:trnW(tca);Name=trnW(tca)
+CBS18098_mt	MFannot	tRNA	7485	7555	.	+	.	ID=CBS18098_mt:trnW(tca):tRNA;Parent=CBS18098_mt:trnW(tca);product=transfer RNA Tryptophan;anticodon=(pos:7517..7519%2Caa:w)
+CBS18098_mt	MFannot	gene	7557	7628	.	+	.	ID=CBS18098_mt:trnF(gaa);Name=trnF(gaa)
+CBS18098_mt	MFannot	tRNA	7557	7628	.	+	.	ID=CBS18098_mt:trnF(gaa):tRNA;Parent=CBS18098_mt:trnF(gaa);product=transfer RNA Phenylalanine;anticodon=(pos:7590..7592%2Caa:f)
+CBS18098_mt	MFannot	gene	7638	7709	.	+	.	ID=CBS18098_mt:trnK(ttt);Name=trnK(ttt)
+CBS18098_mt	MFannot	tRNA	7638	7709	.	+	.	ID=CBS18098_mt:trnK(ttt):tRNA;Parent=CBS18098_mt:trnK(ttt);product=transfer RNA Lysine;anticodon=(pos:7671..7673%2Caa:k)
+CBS18098_mt	MFannot	gene	7789	8598	.	+	.	ID=CBS18098_mt:cox3;Name=cox3
+CBS18098_mt	MFannot	CDS	7789	8598	.	+	0	ID=CBS18098_mt:cox3:CDS;Parent=CBS18098_mt:cox3;product=cytochrome c oxidase subunit 3;EC_number=1.9.3.1
+CBS18098_mt	MFannot	gene	8622	11148	.	+	.	ID=CBS18098_mt:rnl;Name=rnl
+CBS18098_mt	MFannot	rRNA	8622	11148	.	+	.	ID=CBS18098_mt:rnl:rRNA;Parent=CBS18098_mt:rnl;product=large subunit ribosomal RNA
+CBS18098_mt	MFannot	gene	11277	11347	.	+	.	ID=CBS18098_mt:trnA(tgc);Name=trnA(tgc)
+CBS18098_mt	MFannot	tRNA	11277	11347	.	+	.	ID=CBS18098_mt:trnA(tgc):tRNA;Parent=CBS18098_mt:trnA(tgc);product=transfer RNA Alanine;anticodon=(pos:11309..11311%2Caa:a)
+CBS18098_mt	MFannot	gene	11392	12132	.	+	.	ID=CBS18098_mt:cox2;Name=cox2
+CBS18098_mt	MFannot	CDS	11392	12132	.	+	0	ID=CBS18098_mt:cox2:CDS;Parent=CBS18098_mt:cox2;product=cytochrome c oxidase subunit 2;EC_number=1.9.3.1
+CBS18098_mt	MFannot	gene	12118	12189	.	+	.	ID=CBS18098_mt:trnN(gtt);Name=trnN(gtt)
+CBS18098_mt	MFannot	tRNA	12118	12189	.	+	.	ID=CBS18098_mt:trnN(gtt):tRNA;Parent=CBS18098_mt:trnN(gtt);product=transfer RNA Asparagine;anticodon=(pos:12150..12152%2Caa:n)
+CBS18098_mt	MFannot	gene	12391	12831	.	+	.	ID=CBS18098_mt:nad6;Name=nad6
+CBS18098_mt	MFannot	CDS	12391	12831	.	+	0	ID=CBS18098_mt:nad6:CDS;Parent=CBS18098_mt:nad6;product=NADH dehydrogenase subunit 6;EC_number=1.6.5.3
+CBS18098_mt	MFannot	gene	12831	13829	.	+	.	ID=CBS18098_mt:nad1;Name=nad1
+CBS18098_mt	MFannot	CDS	12831	13829	.	+	0	ID=CBS18098_mt:nad1:CDS;Parent=CBS18098_mt:nad1;product=NADH dehydrogenase subunit 1;EC_number=1.6.5.3
+CBS18098_mt	MFannot	gene	13809	13888	.	+	.	ID=CBS18098_mt:trnL(taa);Name=trnL(taa)
+CBS18098_mt	MFannot	tRNA	13809	13888	.	+	.	ID=CBS18098_mt:trnL(taa):tRNA;Parent=CBS18098_mt:trnL(taa);product=transfer RNA Leucine;anticodon=(pos:13842..13844%2Caa:l)
+CBS18098_mt	MFannot	gene	13891	13974	.	+	.	ID=CBS18098_mt:trnY(gta);Name=trnY(gta)
+CBS18098_mt	MFannot	tRNA	13891	13974	.	+	.	ID=CBS18098_mt:trnY(gta):tRNA;Parent=CBS18098_mt:trnY(gta);product=transfer RNA Tyrosine;anticodon=(pos:13926..13928%2Caa:y)
+CBS18098_mt	MFannot	gene	14084	14155	.	+	.	ID=CBS18098_mt:trnH(gtg);Name=trnH(gtg)
+CBS18098_mt	MFannot	tRNA	14084	14155	.	+	.	ID=CBS18098_mt:trnH(gtg):tRNA;Parent=CBS18098_mt:trnH(gtg);product=transfer RNA Histidine;anticodon=(pos:14117..14119%2Caa:h)
+CBS18098_mt	MFannot	gene	14157	14229	.	+	.	ID=CBS18098_mt:trnM(cat).3;Name=trnM(cat);note=copy 3
+CBS18098_mt	MFannot	tRNA	14157	14229	.	+	.	ID=CBS18098_mt:trnM(cat).3:tRNA;Parent=CBS18098_mt:trnM(cat).3;product=transfer RNA Methionine;anticodon=(pos:14191..14193%2Caa:m)
+CBS18098_mt	MFannot	gene	14356	14428	.	+	.	ID=CBS18098_mt:trnT(tgt);Name=trnT(tgt)
+CBS18098_mt	MFannot	tRNA	14356	14428	.	+	.	ID=CBS18098_mt:trnT(tgt):tRNA;Parent=CBS18098_mt:trnT(tgt);product=transfer RNA Threonine;anticodon=(pos:14389..14391%2Caa:t)
+CBS18098_mt	MFannot	gene	14444	14514	.	+	.	ID=CBS18098_mt:trnE(ttc);Name=trnE(ttc)
+CBS18098_mt	MFannot	tRNA	14444	14514	.	+	.	ID=CBS18098_mt:trnE(ttc):tRNA;Parent=CBS18098_mt:trnE(ttc);product=Glutamate;anticodon=(pos:14476..14478%2Caa:e)
+CBS18098_mt	MFannot	gene	14557	14628	.	+	.	ID=CBS18098_mt:trnG(tcc);Name=trnG(tcc)
+CBS18098_mt	MFannot	tRNA	14557	14628	.	+	.	ID=CBS18098_mt:trnG(tcc):tRNA;Parent=CBS18098_mt:trnG(tcc);product=transfer RNA Glycine;anticodon=(pos:14590..14592%2Caa:g)
+CBS18098_mt	MFannot	gene	14632	14704	.	+	.	ID=CBS18098_mt:trnC(gca);Name=trnC(gca)
+CBS18098_mt	MFannot	tRNA	14632	14704	.	+	.	ID=CBS18098_mt:trnC(gca):tRNA;Parent=CBS18098_mt:trnC(gca);product=transfer RNA Cysteine;anticodon=(pos:14666..14668%2Caa:c)
+CBS18098_mt	MFannot	gene	14796	14868	.	+	.	ID=CBS18098_mt:trnP(tgg);Name=trnP(tgg)
+CBS18098_mt	MFannot	tRNA	14796	14868	.	+	.	ID=CBS18098_mt:trnP(tgg):tRNA;Parent=CBS18098_mt:trnP(tgg);product=transfer RNA Proline;anticodon=(pos:14829..14831%2Caa:p)
+CBS18098_mt	MFannot	gene	14961	15107	.	+	.	ID=CBS18098_mt:atp8;Name=atp8
+CBS18098_mt	MFannot	CDS	14961	15107	.	+	0	ID=CBS18098_mt:atp8:CDS;Parent=CBS18098_mt:atp8;product=ATP synthase F0 subunit 8;EC_number=3.6.3.14
+CBS18098_mt	MFannot	gene	15356	16099	.	+	.	ID=CBS18098_mt:atp6;Name=atp6
+CBS18098_mt	MFannot	CDS	15356	16099	.	+	0	ID=CBS18098_mt:atp6:CDS;Parent=CBS18098_mt:atp6;product=ATP synthase F0 subunit a;EC_number=3.6.3.14
+CBS18098_mt	MFannot	gene	16325	16555	.	+	.	ID=CBS18098_mt:atp9;Name=atp9
+CBS18098_mt	MFannot	CDS	16325	16555	.	+	0	ID=CBS18098_mt:atp9:CDS;Parent=CBS18098_mt:atp9;product=ATP synthase F0 subunit c;EC_number=3.6.3.14
+CBS18098_mt	MFannot	gene	16882	17127	.	+	.	ID=CBS18098_mt:nad4L;Name=nad4L
+CBS18098_mt	MFannot	CDS	16882	17127	.	+	0	ID=CBS18098_mt:nad4L:CDS;Parent=CBS18098_mt:nad4L;product=NADH dehydrogenase subunit 4L;EC_number=1.6.5.3
+CBS18098_mt	MFannot	gene	17127	18785	.	+	.	ID=CBS18098_mt:nad5;Name=nad5
+CBS18098_mt	MFannot	CDS	17127	18785	.	+	0	ID=CBS18098_mt:nad5:CDS;Parent=CBS18098_mt:nad5;product=NADH dehydrogenase subunit 5;EC_number=1.6.5.3
+CBS18098_mt	MFannot	gene	19905	20954	.	+	.	ID=CBS18098_mt:orf349;Name=orf349
+CBS18098_mt	MFannot	CDS	19905	20954	.	+	0	ID=CBS18098_mt:orf349:CDS;Parent=CBS18098_mt:orf349;product=hypothetical protein;note=LAGLIDADG;transl_except=(pos:19905..19907%2C aa : Q)
+CBS18098_mt	MFannot	gene	19032	23364	.	+	.	ID=CBS18098_mt:cox1;Name=cox1
+CBS18098_mt	MFannot	CDS	19032	19904	.	+	0	ID=CBS18098_mt:cox1:CDS;Parent=CBS18098_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+CBS18098_mt	MFannot	CDS	21157	21260	.	+	0	ID=CBS18098_mt:cox1:CDS;Parent=CBS18098_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+CBS18098_mt	MFannot	CDS	22722	23364	.	+	1	ID=CBS18098_mt:cox1:CDS;Parent=CBS18098_mt:cox1;product=cytochrome c oxidase subunit 1;EC_number=1.9.3.1
+CBS18098_mt	MFannot	exon	19032	19904	.	+	.	Parent=CBS18098_mt:cox1;number=1
+CBS18098_mt	MFannot	exon	21157	21260	.	+	.	Parent=CBS18098_mt:cox1;number=2
+CBS18098_mt	MFannot	exon	22722	23364	.	+	.	Parent=CBS18098_mt:cox1;number=3
+CBS18098_mt	MFannot	intron	19905	21156	.	+	.	Parent=CBS18098_mt:cox1;number=1;note=Group IB
+CBS18098_mt	MFannot	intron	21261	22721	.	+	.	Parent=CBS18098_mt:cox1;number=2;note=Group I%3B boundaries corrected manually (see fix_cox1.py)
+CBS18098_mt	MFannot	gene	21262	22248	.	+	.	ID=CBS18098_mt:orf328;Name=orf328
+CBS18098_mt	MFannot	CDS	21262	22248	.	+	0	ID=CBS18098_mt:orf328:CDS;Parent=CBS18098_mt:orf328;product=LAGLIDADG homing endonuclease;note=cox1 intron 2 ORF%2C in frame with upstream exon
